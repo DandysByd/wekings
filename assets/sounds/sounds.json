@@ -1,0 +1,545 @@
+{
+ "effects": {
+  "angryf": {
+   "variants": 3,
+   "seconds": 1.3
+  },
+  "angrym": {
+   "variants": 3,
+   "seconds": 0.5
+  },
+  "anvil": {
+   "variants": 3,
+   "seconds": 1.1
+  },
+  "armour": {
+   "variants": 3,
+   "seconds": 0.82
+  },
+  "arrowhit": {
+   "variants": 2,
+   "seconds": 0.16
+  },
+  "axe": {
+   "variants": 3,
+   "seconds": 0.26
+  },
+  "badger": {
+   "variants": 2,
+   "seconds": 1.1
+  },
+  "bear": {
+   "variants": 3,
+   "seconds": 2.0
+  },
+  "bell": {
+   "variants": 2,
+   "seconds": 3.5
+  },
+  "bellfar": {
+   "variants": 1,
+   "seconds": 5.0
+  },
+  "bells": {
+   "variants": 2,
+   "seconds": 0.89
+  },
+  "bite": {
+   "variants": 2,
+   "seconds": 0.4
+  },
+  "blunt": {
+   "variants": 3,
+   "seconds": 0.23
+  },
+  "boar": {
+   "variants": 3,
+   "seconds": 1.2
+  },
+  "bow": {
+   "variants": 3,
+   "seconds": 0.6
+  },
+  "burst": {
+   "variants": 2,
+   "seconds": 1.2
+  },
+  "camel": {
+   "variants": 2,
+   "seconds": 2.28
+  },
+  "cart": {
+   "variants": 1,
+   "seconds": 2.99
+  },
+  "chant": {
+   "variants": 2,
+   "seconds": 1.8
+  },
+  "cheer": {
+   "variants": 2,
+   "seconds": 2.8
+  },
+  "chest": {
+   "variants": 2,
+   "seconds": 1.4
+  },
+  "claw": {
+   "variants": 2,
+   "seconds": 0.5
+  },
+  "cloth": {
+   "variants": 2,
+   "seconds": 0.7
+  },
+  "coins": {
+   "variants": 3,
+   "seconds": 0.89
+  },
+  "coinsbig": {
+   "variants": 2,
+   "seconds": 1.8
+  },
+  "cork": {
+   "variants": 1,
+   "seconds": 0.38
+  },
+  "crossbow": {
+   "variants": 2,
+   "seconds": 0.14
+  },
+  "crow": {
+   "variants": 2,
+   "seconds": 1.19
+  },
+  "crowdoh": {
+   "variants": 2,
+   "seconds": 1.0
+  },
+  "demon": {
+   "variants": 2,
+   "seconds": 2.4
+  },
+  "dodge": {
+   "variants": 3,
+   "seconds": 0.26
+  },
+  "dog": {
+   "variants": 2,
+   "seconds": 1.09
+  },
+  "door": {
+   "variants": 3,
+   "seconds": 1.6
+  },
+  "drink": {
+   "variants": 2,
+   "seconds": 1.58
+  },
+  "eagle": {
+   "variants": 2,
+   "seconds": 0.59
+  },
+  "fall": {
+   "variants": 3,
+   "seconds": 0.55
+  },
+  "fire": {
+   "variants": 2,
+   "seconds": 1.08
+  },
+  "flesh": {
+   "variants": 3,
+   "seconds": 0.35
+  },
+  "gallop": {
+   "variants": 1,
+   "seconds": 3.19
+  },
+  "gaspf": {
+   "variants": 2,
+   "seconds": 0.51
+  },
+  "gaspm": {
+   "variants": 1,
+   "seconds": 0.7
+  },
+  "ghost": {
+   "variants": 2,
+   "seconds": 2.1
+  },
+  "goat": {
+   "variants": 2,
+   "seconds": 1.2
+  },
+  "gong": {
+   "variants": 2,
+   "seconds": 3.5
+  },
+  "gruntf": {
+   "variants": 3,
+   "seconds": 0.6
+  },
+  "gruntm": {
+   "variants": 4,
+   "seconds": 0.41
+  },
+  "gull": {
+   "variants": 2,
+   "seconds": 1.8
+  },
+  "harpswell": {
+   "variants": 2,
+   "seconds": 1.8
+  },
+  "hay": {
+   "variants": 2,
+   "seconds": 0.9
+  },
+  "heal": {
+   "variants": 1,
+   "seconds": 1.8
+  },
+  "hen": {
+   "variants": 2,
+   "seconds": 1.4
+  },
+  "hex": {
+   "variants": 2,
+   "seconds": 1.6
+  },
+  "hmf": {
+   "variants": 2,
+   "seconds": 0.26
+  },
+  "hmm": {
+   "variants": 2,
+   "seconds": 0.86
+  },
+  "horse": {
+   "variants": 2,
+   "seconds": 1.6
+  },
+  "howl": {
+   "variants": 2,
+   "seconds": 3.2
+  },
+  "hurtf": {
+   "variants": 3,
+   "seconds": 0.6
+  },
+  "hurtm": {
+   "variants": 4,
+   "seconds": 0.59
+  },
+  "hyena": {
+   "variants": 1,
+   "seconds": 1.22
+  },
+  "jewel": {
+   "variants": 2,
+   "seconds": 0.8
+  },
+  "laughf": {
+   "variants": 3,
+   "seconds": 1.8
+  },
+  "laughm": {
+   "variants": 3,
+   "seconds": 1.78
+  },
+  "lynx": {
+   "variants": 3,
+   "seconds": 1.17
+  },
+  "monkey": {
+   "variants": 2,
+   "seconds": 1.38
+  },
+  "mule": {
+   "variants": 2,
+   "seconds": 1.2
+  },
+  "open": {
+   "variants": 1,
+   "seconds": 0.7
+  },
+  "owl": {
+   "variants": 2,
+   "seconds": 2.05
+  },
+  "ox": {
+   "variants": 3,
+   "seconds": 1.88
+  },
+  "page": {
+   "variants": 3,
+   "seconds": 0.69
+  },
+  "pearl": {
+   "variants": 2,
+   "seconds": 1.12
+  },
+  "press": {
+   "variants": 2,
+   "seconds": 0.37
+  },
+  "punch": {
+   "variants": 3,
+   "seconds": 0.2
+  },
+  "quench": {
+   "variants": 1,
+   "seconds": 1.58
+  },
+  "quill": {
+   "variants": 2,
+   "seconds": 1.0
+  },
+  "rattle": {
+   "variants": 3,
+   "seconds": 0.89
+  },
+  "refuse": {
+   "variants": 2,
+   "seconds": 0.4
+  },
+  "roar": {
+   "variants": 3,
+   "seconds": 2.35
+  },
+  "rooster": {
+   "variants": 1,
+   "seconds": 1.92
+  },
+  "sail": {
+   "variants": 1,
+   "seconds": 2.06
+  },
+  "shield": {
+   "variants": 3,
+   "seconds": 0.36
+  },
+  "shoutf": {
+   "variants": 3,
+   "seconds": 1.09
+  },
+  "shoutm": {
+   "variants": 3,
+   "seconds": 1.1
+  },
+  "sighf": {
+   "variants": 2,
+   "seconds": 1.12
+  },
+  "sighm": {
+   "variants": 2,
+   "seconds": 1.09
+  },
+  "snake": {
+   "variants": 2,
+   "seconds": 1.1
+  },
+  "snore": {
+   "variants": 1,
+   "seconds": 1.96
+  },
+  "spell": {
+   "variants": 2,
+   "seconds": 1.33
+  },
+  "stag": {
+   "variants": 2,
+   "seconds": 2.2
+  },
+  "stone": {
+   "variants": 2,
+   "seconds": 0.3
+  },
+  "stun": {
+   "variants": 1,
+   "seconds": 1.6
+  },
+  "swing": {
+   "variants": 4,
+   "seconds": 0.22
+  },
+  "swingbig": {
+   "variants": 4,
+   "seconds": 0.47
+  },
+  "sword": {
+   "variants": 4,
+   "seconds": 0.72
+  },
+  "tap": {
+   "variants": 3,
+   "seconds": 0.22
+  },
+  "thunder": {
+   "variants": 2,
+   "seconds": 4.0
+  },
+  "tiger": {
+   "variants": 3,
+   "seconds": 1.6
+  },
+  "train": {
+   "variants": 3,
+   "seconds": 0.2
+  },
+  "unsheathe": {
+   "variants": 2,
+   "seconds": 1.08
+  },
+  "witch": {
+   "variants": 2,
+   "seconds": 1.99
+  },
+  "wolf": {
+   "variants": 3,
+   "seconds": 1.3
+  },
+  "woodgear": {
+   "variants": 1,
+   "seconds": 0.26
+  },
+  "yawnf": {
+   "variants": 2,
+   "seconds": 1.99
+  },
+  "yawnm": {
+   "variants": 2,
+   "seconds": 1.47
+  }
+ },
+ "loops": {
+  "arena": {
+   "seconds": 11.9,
+   "overlap": 1.5
+  },
+  "birds": {
+   "seconds": 24.0,
+   "overlap": 1.5
+  },
+  "cave": {
+   "seconds": 19.7,
+   "overlap": 1.5
+  },
+  "cicadas": {
+   "seconds": 24.0,
+   "overlap": 1.5
+  },
+  "crickets": {
+   "seconds": 26.0,
+   "overlap": 1.5
+  },
+  "crowd": {
+   "seconds": 13.6,
+   "overlap": 1.5
+  },
+  "hearth": {
+   "seconds": 25.2,
+   "overlap": 1.5
+  },
+  "market": {
+   "seconds": 12.2,
+   "overlap": 1.5
+  },
+  "rain": {
+   "seconds": 23.0,
+   "overlap": 1.5
+  },
+  "sea": {
+   "seconds": 25.9,
+   "overlap": 1.5
+  },
+  "stable": {
+   "seconds": 24.0,
+   "overlap": 1.5
+  },
+  "storm": {
+   "seconds": 24.9,
+   "overlap": 1.5
+  },
+  "stream": {
+   "seconds": 20.6,
+   "overlap": 1.5
+  },
+  "wind": {
+   "seconds": 11.2,
+   "overlap": 1.5
+  },
+  "windchimes": {
+   "seconds": 15.1,
+   "overlap": 1.5
+  },
+  "yard": {
+   "seconds": 18.7,
+   "overlap": 1.5
+  }
+ },
+ "music": {
+  "boss": {
+   "seconds": 33.0,
+   "overlap": 3.0
+  },
+  "england": {
+   "seconds": 44.538,
+   "overlap": 3.0
+  },
+  "fight": {
+   "seconds": 33.476,
+   "overlap": 3.0
+  },
+  "japan": {
+   "seconds": 51.0,
+   "overlap": 3.0
+  },
+  "native": {
+   "seconds": 56.333,
+   "overlap": 3.0
+  },
+  "nordic": {
+   "seconds": 53.526,
+   "overlap": 3.0
+  },
+  "steppe": {
+   "seconds": 41.4,
+   "overlap": 3.0
+  },
+  "sultanate": {
+   "seconds": 44.739,
+   "overlap": 3.0
+  }
+ },
+ "tunes": {
+  "calling": {
+   "seconds": 8.45
+  },
+  "danger": {
+   "seconds": 5.73
+  },
+  "defeat": {
+   "seconds": 7.55
+  },
+  "found": {
+   "seconds": 4.5
+  },
+  "horn": {
+   "seconds": 6.75
+  },
+  "legendary": {
+   "seconds": 7.29
+  },
+  "level": {
+   "seconds": 6.5
+  },
+  "task": {
+   "seconds": 4.43
+  },
+  "victory": {
+   "seconds": 6.64
+  }
+ }
+}
