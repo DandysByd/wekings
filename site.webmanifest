@@ -1,0 +1,27 @@
+{
+  "name": "WeKings",
+  "short_name": "WeKings",
+  "description": "WeKings is a free 2D role-playing game for the browser. Choose a birthplace, send your hero on quests and learn one of 54 specializations.",
+  "id": "/wekings/",
+  "start_url": "/wekings/",
+  "scope": "/wekings/",
+  "display": "standalone",
+  "background_color": "#2b2118",
+  "theme_color": "#2b2118",
+  "lang": "en",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "/wekings/assets/extra/emblem-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/wekings/assets/extra/emblem-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
