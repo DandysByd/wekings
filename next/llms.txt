@@ -21,7 +21,7 @@ Each hero starts as a farmhand. At level 10, a trial gives the class: close comb
 
 ### Which lands are in the world?
 
-The world has six lands: the North, the West, the South, the East, the Steppe and the Native lands. Each land has its own village, people, animals, enemies and bosses. The birthplace also gives your hero a trait for life.
+The world has six lands: Scandia, Albion, Persia, Yamato, Scythia and Vinland. Each land has its own village, people, animals, enemies and bosses. The birthplace also gives your hero a trait for life.
 
 ### How do the fights work?
 
