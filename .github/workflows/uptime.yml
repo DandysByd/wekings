@@ -17,10 +17,17 @@ jobs:
         with:
           persist-credentials: false
           sparse-checkout: .github
-      - name: The game is online and complete
+      - name: Each game is online and complete
+        env:
+          WORLD: ${{ secrets.WORLD }}
         run: |
-          for pause in 60 120 0; do
-            node .github/check-site.mjs https://dandysbyd.github.io/wekings/ --pages && exit 0
-            sleep $pause
-          done
-          exit 1
+          if [ -n "$WORLD" ]; then echo "::add-mask::${WORLD#https://}"; fi
+          check() {
+            for pause in 60 120 0; do
+              node .github/check-site.mjs "$@" && return 0
+              sleep $pause
+            done
+            return 1
+          }
+          check https://dandysbyd.github.io/wekings/ --pages
+          if [ -n "$WORLD" ]; then check "$WORLD"; fi
