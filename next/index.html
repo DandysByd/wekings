@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2b2118" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/wekings/next/assets/extra/emblem-32.png" />
+    <link rel="apple-touch-icon" href="/wekings/next/assets/extra/emblem-192.png" />
+    <link rel="preload" href="/wekings/next/assets/fonts/AlegreyaSC-Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/wekings/next/assets/fonts/Alegreya-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <title>WeKings: a free browser game of quests and duels</title>
+    <style>
+      body { margin: 0; background: #1d1209; }
+      .start-sign { position: relative; display: grid; place-content: center; justify-items: center; gap: 14px; min-height: 100vh; min-height: 100dvh; color: #f3e6c4; }
+      .start-sign h1 { margin: 0; font: 700 clamp(2.4rem, 8vw, 3.4rem)/1 'Alegreya SC', Georgia, serif; letter-spacing: 0.06em; }
+      .start-sign i { width: 148px; height: 2px; background: linear-gradient(90deg, transparent, #f0cf6a, transparent) 0 0 / 200% 100%; animation: start-line 1.6s linear infinite; }
+      .start-sign a { position: absolute; left: 50%; top: calc(50% + 48px); margin-left: -14px; color: #f0cf6a; animation: start-again 1ms 12s both; }
+      @keyframes start-line { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+      @keyframes start-again { from { visibility: hidden; } to { visibility: visible; } }
+      @media (prefers-reduced-motion: reduce) { .start-sign i { animation: none; } }
+    </style>
+    <noscript><style>.start-sign i, .start-sign a { display: none; }</style></noscript>
+    <script type="module" crossorigin src="/wekings/next/assets/index-BgLU3gj-.js"></script>
+    <link rel="modulepreload" crossorigin href="/wekings/next/assets/react-wQPl6Gec.js">
+    <link rel="stylesheet" crossorigin href="/wekings/next/assets/index-DDsF-f12.css">
+    <link rel="manifest" href="/wekings/next/site.webmanifest">
+    <meta name="description" content="WeKings is a free 2D role-playing game for the browser. Choose a birthplace, send your hero on quests and learn one of 54 specializations.">
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://dandysbyd.github.io/wekings/next/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WeKings">
+    <meta property="og:title" content="WeKings: a free browser game of quests and duels">
+    <meta property="og:description" content="WeKings is a free 2D role-playing game for the browser. Choose a birthplace, send your hero on quests and learn one of 54 specializations.">
+    <meta property="og:url" content="https://dandysbyd.github.io/wekings/next/">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:image" content="https://dandysbyd.github.io/wekings/next/assets/extra/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="WeKings">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"WeKings","url":"https://dandysbyd.github.io/wekings/next/"},{"@type":["VideoGame","WebApplication"],"name":"WeKings","description":"WeKings is a free 2D role-playing game for the browser. Choose a birthplace, send your hero on quests and learn one of 54 specializations.","url":"https://dandysbyd.github.io/wekings/next/","image":"https://dandysbyd.github.io/wekings/next/assets/extra/share.jpg","genre":"Role-playing game","applicationCategory":"GameApplication","gamePlatform":"Web browser","operatingSystem":"Any","inLanguage":["en","cs","de","es","it"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <filter id="deckle" x="-3%" y="-3%" width="106%" height="106%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="11" result="grain" />
+        <feDisplacementMap in="SourceGraphic" in2="grain" scale="9" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+      <filter id="deckle-fine" x="-6%" y="-20%" width="112%" height="140%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="4" result="grain" />
+        <feDisplacementMap in="SourceGraphic" in2="grain" scale="5" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </svg>
+    <div id="root">
+      <div class="start-sign">
+        <h1>WeKings</h1>
+        <i></i>
+        <a href="" aria-label="Try again">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 12a8 8 0 1 1-2.6-5.9M20 3v4.6h-4.6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+    <noscript>
+      <p style="position: fixed; inset: auto 0 20vh; margin: 0 16px; color: #f3e6c4; font: 500 1.1rem/1.4 Alegreya, Georgia, serif; text-align: center">
+        The game needs JavaScript. <a href="/wekings/next/about" style="color: #f0cf6a">About the game</a>
+      </p>
+    </noscript>
+  </body>
+</html>
