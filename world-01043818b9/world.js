@@ -398,8 +398,8 @@ if(q!=null)return q}else if(a.bM("https")){p=s.j(0,"https_proxy")
 q=o.$1(p==null?s.j(0,"HTTPS_PROXY"):p)
 if(q!=null)return q}return"DIRECT"},
 C3(a){var s,r,q,p
-try{s=a.gqh()
-r=a.gqi()
+try{s=a.gqg()
+r=a.gqh()
 q=a.gbt()
 return new A.jf(s,r,q)}catch(p){}return null},
 I_(a){var s=A.Gf(new A.aj(B.ka,t.Ak.a(new A.r0(a.toLowerCase())),t.re),t.g3)
@@ -1162,7 +1162,7 @@ if(typeof a=="string")return JSON.stringify(a)
 if(a instanceof A.bP)return a.p(0)
 if(a instanceof A.c_)return a.jl(!0)
 s=$.EX()
-for(r=0;r<1;++r){q=s[r].pM(a)
+for(r=0;r<1;++r){q=s[r].pL(a)
 if(q!=null)return q}return"Instance of '"+A.lk(a)+"'"},
 GF(){return Date.now()},
 GI(){var s,r
@@ -3324,7 +3324,7 @@ if(!(g<q))return A.d(f,g)
 f[g]=61}return 0}return(i<<2|3-h)>>>0}for(p=c;p<d;){n=s.j(b,p)
 if(n<0||n>255)break;++p}throw A.a(A.Z(b,"Not a byte value at index "+p+": 0x"+B.c.f_(s.j(b,p),16),null))},
 yC(a){if(a==null)return null
-return B.kS.j(0,a.toLowerCase())},
+return B.kR.j(0,a.toLowerCase())},
 B6(a,b,c){return new A.iu(a,b)},
 Jt(a){return a.l()},
 Iw(a,b){return new A.uM(a,[],A.L0())},
@@ -3666,7 +3666,7 @@ if(!s.n())return a
 if(c.length===0){do a+=A.w(s.gq())
 while(s.n())}else{a+=A.w(s.gq())
 while(s.n())a=a+c+A.w(s.gq())}return a},
-Bf(a,b){return new A.l8(a,b.gpd(),b.gpt(),b.gpg())},
+Bf(a,b){return new A.l8(a,b.gpd(),b.gps(),b.gpg())},
 qL(){var s,r,q=A.GE()
 if(q==null)throw A.a(A.X("'Uri.base' is not supported"))
 s=$.BM
@@ -4501,7 +4501,7 @@ t.U.a(s)
 return s},
 IK(){return A.II()},
 Hu(a,b,c,d,e){return A.GV(a,b,c,d,e,null).a1(new A.q9(),t.um)},
-Ht(a,b,c,d){return a.pY().a1(new A.q6(c,b,d,null,null),t.nn).a1(new A.q7(),t.qW)},
+Ht(a,b,c,d){return a.pX().a1(new A.q6(c,b,d,null,null),t.nn).a1(new A.q7(),t.qW)},
 GV(a,b,c,d,e,f){return A.GW(a,b).a1(new A.pV(c,e,d,f),t.Fe)},
 Bq(a,b,c,d,e,f,g){var s,r,q
 a.shJ(!1)
@@ -4837,7 +4837,7 @@ vB:function vB(){},
 Dt(a,b){var s,r,q,p,o=b.a,n=b.c,m=3-(a.dK===A.c1(o,n)?a.cR:0),l=A.yB(a.f),k=A.CW(a)
 o=m>0?0:b.hk(A.c1(o,n)+1)
 n=A.e([],t.zn)
-for(s=a.cr,r=0;r<6;++r){q=B.e_[r]
+for(s=a.cr,r=0;r<6;++r){q=B.e0[r]
 p=s.j(0,q.c)
 n.push(new A.fV(q,(p==null?0:p)>=20))}return new A.oa(l,20,k,10,m,o,n)},
 CW(a){var s,r,q,p,o,n=a.cr,m=n.j(0,a.f),l=(m==null?0:m)+1
@@ -5253,7 +5253,7 @@ w5:function w5(a){this.a=a},
 w6:function w6(a){this.a=a},
 yd:function yd(a){this.a=a},
 Mc(a,b){var s,r,q,p,o,n,m,l,k=A.e([],t.tl)
-for(s=b.a,r=b.c.a,q=0;q<18;++q){p=B.bO[q]
+for(s=b.a,r=b.c.a,q=0;q<18;++q){p=B.bQ[q]
 if(p.c===a.f){o=p.d
 n=a.y
 m=A.Bx(o)
@@ -5263,7 +5263,7 @@ k.push(new A.l2(p,10*o,m*(n+2),l))}}return k},
 DS(a,b){var s=a.k4
 return s==null||s.b<=b?0:10*s.a.d},
 LN(a,b){var s
-if(a.r)return A.ec(new A.aj(B.bO,t.lf.a(new A.xI(a,A.H9(a.y))),t.cE),t.kx)
+if(a.r)return A.ec(new A.aj(B.bQ,t.lf.a(new A.xI(a,A.H9(a.y))),t.cE),t.kx)
 s=a.k4
 return s==null||s.b<=b?null:s.a},
 JK(a,b,c){var s=a.k4
@@ -5602,7 +5602,7 @@ _.a=l
 _.b=m},
 nE:function nE(a){this.a=a},
 yA(a){var s,r,q=A.e([],t.cm)
-for(s=0;s<36;++s){r=B.dQ[s]
+for(s=0;s<36;++s){r=B.dR[s]
 if(r.c===a)q.push(r)}return q},
 ad:function ad(a,b,c,d,e){var _=this
 _.c=a
@@ -5610,7 +5610,7 @@ _.d=b
 _.e=c
 _.a=d
 _.b=e},
-yB(a){return B.b.eN(B.e_,new A.o9(a))},
+yB(a){return B.b.eN(B.e0,new A.o9(a))},
 ce:function ce(a,b,c,d,e){var _=this
 _.c=a
 _.d=b
@@ -5701,7 +5701,7 @@ n=!0}m=B.m===r
 r=m
 l=!0}else r=!1
 if(r){r=B.jD
-break A}j=B.u===c
+break A}j=B.q===c
 r=j
 if(r)if(o)r=q
 else{if(n)r=p
@@ -5719,7 +5719,7 @@ n=!0}m=B.m===r
 r=m
 l=!0}else r=!1
 if(r){r=B.jc
-break A}i=B.r===c
+break A}i=B.u===c
 r=i
 if(r)if(o)r=q
 else{if(n)r=p
@@ -5737,7 +5737,7 @@ n=!0}h=B.l===r
 r=h
 g=!0}else{g=!1
 r=!1}if(r){r=B.kc
-break A}f=B.t===c
+break A}f=B.r===c
 r=f
 if(r)if(o)r=q
 else{if(n)r=p
@@ -5755,7 +5755,7 @@ n=!0}h=B.l===r
 r=h
 g=!0}else r=!1
 if(r){r=B.k2
-break A}e=B.q===c
+break A}e=B.t===c
 r=e
 if(r)if(g)r=h
 else{if(n)r=p
@@ -5877,18 +5877,18 @@ for(s=A.yZ(a),r=s.length,q=0;q<r;++q)p.m(0,s[q].a)
 p=A.af(p,p.$ti.c)
 return p},
 GN(a,b){var s,r
-A:{if(B.aA===a){s="Sir Edric Vale"
+A:{if(B.az===a){s="Sir Edric Vale"
 break A}if(B.aq===a){s="Grey Heron"
-break A}if(B.c0===a){s="Brann Oakhand"
-break A}if(B.ay===a){s="Erden Longlance"
+break A}if(B.c1===a){s="Brann Oakhand"
+break A}if(B.aA===a){s="Erden Longlance"
 break A}if(B.ag===a){s="Saran Windbow"
-break A}if(B.be===a){s="Red Cedar"
+break A}if(B.bh===a){s="Red Cedar"
 break A}if(B.a7===a){s="Nadir the Quiet"
-break A}if(B.aB===a){s="Torvald Redaxe"
+break A}if(B.ay===a){s="Torvald Redaxe"
 break A}if(B.bg===a){s="Ylva Farsight"
-break A}if(B.aS===a){s="Samir Whirlwind"
-break A}if(B.aR===a){s="Takeo Stillblade"
-break A}if(B.az===a){s="Rin Mistfoot"
+break A}if(B.aQ===a){s="Samir Whirlwind"
+break A}if(B.aT===a){s="Takeo Stillblade"
+break A}if(B.aB===a){s="Rin Mistfoot"
 break A}if(a==null){r=B.b.aw(J.Av(B.e5.gab()),b)
 if(r<0)A.i(A.Z(b,"level","No champion without specialization has this level"))
 if(!(r>=0&&r<4))return A.d(B.dL,r)
@@ -5949,37 +5949,37 @@ break A}if("bear"===a||"bison"===a){s=B.rt
 break A}s=B.ro
 break A}return s},
 HS(a){var s
-A:{if(B.aB===a){s=B.rv
-break A}if(B.c4===a){s=B.d0
-break A}if(B.aP===a||B.aA===a){s=B.c9
-break A}if(B.bW===a||B.cR===a){s=B.rp
-break A}if(B.bl===a){s=B.rw
-break A}if(B.cN===a||B.ay===a){s=B.rs
+A:{if(B.ay===a){s=B.rv
+break A}if(B.c0===a){s=B.d0
+break A}if(B.aS===a||B.az===a){s=B.c9
+break A}if(B.c2===a||B.cS===a){s=B.rp
+break A}if(B.bo===a){s=B.rw
+break A}if(B.cT===a||B.aA===a){s=B.rs
 break A}if(B.a7===a){s=B.eC
-break A}if(B.aR===a){s=B.d1
-break A}if(B.bi===a||B.bm===a){s=B.ru
-break A}if(B.aT===a){s=B.d0
-break A}if(B.aQ===a){s=B.eE
-break A}if(B.c1===a){s=B.d2
-break A}if(B.bf===a||B.c_===a){s=B.c9
-break A}if(B.bj===a||B.c2===a){s=B.eD
-break A}if(B.bh===a||B.bo===a||B.bk===a||B.cS===a){s=B.eF
-break A}if(B.bY===a||B.eo===a||B.cT===a){s=B.rr
+break A}if(B.aT===a){s=B.d1
+break A}if(B.be===a||B.bm===a){s=B.ru
+break A}if(B.aP===a){s=B.d0
+break A}if(B.aR===a){s=B.eE
+break A}if(B.c3===a){s=B.d2
+break A}if(B.bj===a||B.c_===a){s=B.c9
+break A}if(B.bf===a||B.bX===a){s=B.eD
+break A}if(B.bk===a||B.bi===a||B.bn===a||B.cO===a){s=B.eF
+break A}if(B.c4===a||B.eo===a||B.cR===a){s=B.rr
 break A}if(B.ag===a){s=B.rq
-break A}if(B.bX===a||B.bZ===a){s=B.bt
-break A}if(B.cQ===a){s=B.rx
-break A}if(B.c6===a){s=B.ry
-break A}if(B.bn===a){s=B.rn
-break A}if(B.c3===a||B.en===a){s=B.eG
-break A}if(B.az===a){s=B.eC
+break A}if(B.c6===a||B.bW===a){s=B.bt
+break A}if(B.cM===a){s=B.rx
+break A}if(B.bY===a){s=B.ry
+break A}if(B.bl===a){s=B.rn
+break A}if(B.c5===a||B.ei===a){s=B.eG
+break A}if(B.aB===a){s=B.eC
 break A}if(B.aq===a){s=B.d1
-break A}if(B.bg===a||B.c0===a||B.c5===a||B.el===a||B.be===a){s=B.bt
-break A}if(B.cO===a||B.cP===a||B.eg===a||B.ej===a){s=B.bt
-break A}if(B.ep===a||B.ek===a||B.ei===a){s=B.bt
-break A}if(B.eq===a||B.em===a){s=B.eG
-break A}if(B.cM===a){s=B.d2
-break A}if(B.aS===a){s=B.d1
-break A}if(B.eh===a){s=B.eF
+break A}if(B.bg===a||B.c1===a||B.bZ===a||B.el===a||B.bh===a){s=B.bt
+break A}if(B.cN===a||B.cP===a||B.ep===a||B.en===a){s=B.bt
+break A}if(B.ej===a||B.eq===a||B.eh===a){s=B.bt
+break A}if(B.em===a||B.ek===a){s=B.eG
+break A}if(B.cQ===a){s=B.d2
+break A}if(B.aQ===a){s=B.d1
+break A}if(B.eg===a){s=B.eF
 break A}s=null}return s},
 el:function el(a,b){this.a=a
 this.b=b},
@@ -6022,7 +6022,7 @@ else n=!1
 if(n)q=p}return q},
 A2(a,b){var s,r
 for(s=t.S;r=a.CW==null,r;){if(!r)A.i(A.J("The battle is over."))
-new A.uW(a,b,A.ci(s),A.ci(s)).ps()}},
+new A.uW(a,b,A.ci(s),A.ci(s)).pr()}},
 Jd(a){var s,r=A.ec(J.Aw(a.c,new A.vo()),t.u),q=r==null?null:r.e
 A:{if(B.F===q||B.Q===q){s=B.eI
 break A}if(B.ak===q||B.U===q){s=B.eH
@@ -6077,7 +6077,7 @@ Kq(a,b,c){var s
 if(a.w)return 0
 s=a.e
 if(s===B.p&&b===A.zG(a,c))return 10
-if(s===B.t&&b===B.X)return 12
+if(s===B.r&&b===B.X)return 12
 return 0},
 wr(a,b,c){var s,r,q,p,o=A.K7(a),n=A.bL(a,B.a2),m=A.o(t.Y,t.S)
 for(s=0;s<6;++s){r=B.w[s]
@@ -6121,11 +6121,11 @@ h=A.bL(a8,B.a1)
 g=!a8.w
 f=g&&a8.e===B.o?20:0
 e=A.bL(a8,B.R)
-d=g&&a8.e===B.u?8:0
+d=g&&a8.e===B.q?8:0
 c=A.bL(a8,B.ae)
-b=g&&a8.e===B.r?6:0
+b=g&&a8.e===B.u?6:0
 a=A.bL(a8,B.an)
-g=g&&a8.e===B.q?1:0
+g=g&&a8.e===B.t?1:0
 a0=a8.d
 a6=a6?null:a5.e
 return A.kz(h+f,l,a8.b,e+d,i,j,c+b,n,q,b1,s,100,a0,a8.e,a8.c,a+g,p,a6===B.K,r,a1,k,a4,A.BP(a3,a8.x))},
@@ -6426,7 +6426,7 @@ e.i8(B.dV,0.5)
 d=f?a:B.X
 l.h(0,h,A.Kr(A.eS(g,c,"ref-"+i,a0,d,B.ba,c,e,h,a3,c)));++i}return s},
 LH(){var s,r,q,p=A.e([],t.fy)
-for(s=B.kR.gad(),s=s.gv(s);s.n();){r=s.gq()
+for(s=B.kU.gad(),s=s.gv(s);s.n();){r=s.gq()
 q=r.a
 B.b.m(p,A.CF(q.d.c,r.b,q))}for(s=B.e5.gad(),s=s.gv(s);s.n();){r=s.gq()
 q=r.a
@@ -6579,7 +6579,7 @@ s=J.W(a.j(0,"angry"),!0)
 r=A.x(a,"hp")
 q=A.e([],t.x)
 p=t.pC.a(a.j(0,"bleeds"))
-p=J.a6(p==null?B.bP:p)
+p=J.a6(p==null?B.bO:p)
 o=t.DI
 n=t.t
 while(p.n()){m=p.gq()
@@ -6606,7 +6606,7 @@ AA(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,a0){var s=h==null?g.gN():h,r=a==null?A.e([]
 return new A.fO(i,g,c,o,s,l,f,b,p,j,q,e,n,m,r,k,d==null?A.e([],t.lI):d,a0)},
 Fn(a){return A.Fm(t.f.a(a))},
 Fm(a3){var s,r,q,p,o,n,m=A.aL(a3,"id"),l=A.db(a3,"hero",A.Dz(),t.ck),k=A.cS(a3,"enemies",A.KH(),t.u),j=J.W(a3.j(0,"surprise"),!0),i=A.x(a3,"heroHp"),h=A.x(a3,"shield"),g=A.x(a3,"foresight"),f=A.c5(a3,"chargeSpent"),e=J.W(a3.j(0,"wardSpent"),!0),d=J.W(a3.j(0,"mendSpent"),!0),c=A.x(a3,"whirl"),b=A.c5(a3,"focused"),a=J.W(a3.j(0,"stunned"),!0),a0=J.W(a3.j(0,"steady"),!0),a1=A.e([],t.x),a2=t.pC.a(a3.j(0,"bleeds"))
-a2=J.a6(a2==null?B.bP:a2)
+a2=J.a6(a2==null?B.bO:a2)
 s=t.DI
 r=t.t
 while(a2.n()){q=a2.gq()
@@ -6775,7 +6775,7 @@ b0=A.cS(e7,"news",A.Mb(),t.xC)
 b1=A.x(e7,"newsUnread")
 b2=A.c5(e7,"firstQuestDone")
 b3=A.yL(e7,"legends",B.b4,t.jM)
-b4=A.yL(e7,"curios",B.dQ,t.y_)
+b4=A.yL(e7,"curios",B.dR,t.y_)
 b5=t.Fo
 b5=e7.j(0,"lairs")==null?A.o(d7,b5):A.B5(e7,"lairs",B.B,A.LE(),d7,b5)
 b6=e7.j(0,c8)==null?c3:A.x(e7,c8)
@@ -7085,7 +7085,7 @@ _.d=d
 _.e=e
 _.f=f},
 Gx(a){t.f.a(a)
-return new A.eW(A.bt(a,"id",B.bO,t.kx),A.x(a,"until"))},
+return new A.eW(A.bt(a,"id",B.bQ,t.kx),A.x(a,"until"))},
 eW:function eW(a,b){this.a=a
 this.b=b},
 l2:function l2(a,b,c,d){var _=this
@@ -8669,7 +8669,7 @@ if(!(q>=0))return A.d(n,q)
 return A.CV(n[q])}}}m=a.b.a.j(0,"shelf.io.connection_info")
 if(m instanceof A.jf)return A.CV(m.a.gev())
 return"local"},
-CV(a){A.Gc(a).gqb()
+CV(a){A.Gc(a).gqa()
 return a},
 we:function we(a){this.a=a},
 wd:function wd(a,b){this.a=a
@@ -8723,7 +8723,7 @@ q.G(0,s,"/api/pearls/webhook",new A.xW(c))
 q.G(0,"GET","/api/collection",r.M(new A.xX(a)))
 return q},
 Kf(a){var s,r,q,p,o=A.e([],t.xR)
-for(s=t.N,r=t.K,q=0;q<4;++q){p=B.e0[q]
+for(s=t.N,r=t.K,q=0;q<4;++q){p=B.e_[q]
 o.push(A.t(["id",p.b,"label",p.c,"pearls",p.d,"cents",p.e],s,r))}return A.t(["payments","off","currency","EUR","packs",o],s,t.X)},
 xS:function xS(a){this.a=a},
 xT:function xT(a){this.a=a},
@@ -8873,7 +8873,7 @@ e=t.H
 l.ac(l.gmX(),e)
 l.nJ(1)
 k=$.nb()
-j=new A.nm(new A.qb(B.c.u(new A.bC(Date.now(),0,!1).gpJ().a,6e7),1,!1),l,A.KR(),new A.vn(k),1000)
+j=new A.nm(new A.qb(B.c.u(new A.bC(Date.now(),0,!1).gpI().a,6e7),1,!1),l,A.KR(),new A.vn(k),1000)
 A.M6(j)
 A.KQ(l,A.E8())
 i=A.M9(l,new A.bC(Date.now(),0,!1).d3().a)
@@ -9205,7 +9205,7 @@ s=s==null?q:s.b
 if(s==null)s="Quest"
 break A}if(B.at===p){s="Farm work"
 break A}if(B.aV===p){s=a.z
-s=s==null?q:s.gpr()
+s=s==null?q:s.c
 s="Travel to "+(s==null?"":s)
 break A}if(B.aF===p){s="The Depths"
 break A}if(B.bu===p||B.aW===p){s=a.Q
@@ -9297,7 +9297,7 @@ n=!0}k=B.m===r
 r=k
 j=!0}else r=!1
 if(r){r=B.qx
-break A}h=B.u===a
+break A}h=B.q===a
 r=h
 if(r)if(o)r=q
 else{if(n)r=p
@@ -9323,7 +9323,7 @@ n=!0}k=B.m===r
 r=k
 j=!0}else r=!1
 if(r){r=B.qs
-break A}g=B.r===a
+break A}g=B.u===a
 r=g
 if(r)if(o)r=q
 else{if(n)r=p
@@ -9349,7 +9349,7 @@ n=!0}k=B.m===r
 r=k
 j=!0}else r=!1
 if(r){r=B.qp
-break A}f=B.t===a
+break A}f=B.r===a
 r=f
 if(r)if(o)r=q
 else{if(n)r=p
@@ -9375,7 +9375,7 @@ n=!0}k=B.m===r
 r=k
 j=!0}else r=!1
 if(r){r=B.qD
-break A}e=B.q===a
+break A}e=B.t===a
 r=e
 if(r)if(o)r=q
 else{if(n)r=p
@@ -10529,7 +10529,7 @@ s=new Uint8Array(q)
 r=this.b
 B.i.aE(s,0,r.length,r)
 this.b=s},
-pH(){var s,r=this
+pG(){var s,r=this
 if(r.a===0)return $.Al()
 s=J.cP(B.i.gaq(r.b),r.b.byteOffset,r.a)
 r.a=0
@@ -10554,8 +10554,8 @@ $1(a){return t.jh.b(a)},
 $S:114}
 A.mj.prototype={}
 A.mh.prototype={
-gpB(){return this.d.x1},
-gpX(){var s=this.a.r
+gpA(){return this.d.x1},
+gpW(){var s=this.a.r
 s.toString
 return s},
 goe(){var s,r,q,p=this.b
@@ -10571,7 +10571,7 @@ s.toString
 return s===301||s===308||s===302||s===303||s===307}else if(s==="POST"){s=this.a.r
 s.toString
 return s===303}return!1},
-pA(){var s,r,q,p,o,n,m,l=this,k={}
+pz(){var s,r,q,p,o,n,m,l=this,k={}
 k.a=s
 k.b=r
 k.b=k.a=null
@@ -10580,7 +10580,7 @@ q.toString
 if(q===303&&l.d.ok==="POST")k.a="GET"
 else k.a=l.d.ok
 p=l.a.e.ku("location")
-if(p==null)throw A.a(A.GY("Server response has no Location header for redirect",l.gpB()))
+if(p==null)throw A.a(A.GY("Server response has no Location header for redirect",l.gpA()))
 k.b=A.iW(p)
 for(q=l.d.x1,o=q.length,n=0;n<q.length;q.length===o||(0,A.z)(q),++n)if(q[n].c.a9(0,k.b)){o=A.eB(new A.hg("Redirect loop detected",q),null)
 m=new A.v($.A,t.iC)
@@ -10823,7 +10823,7 @@ r.d=!1
 r.md(s,o==="CONNECT"||o==="DELETE"||o==="GET"||o==="HEAD")
 s.aF(13)
 s.aF(10)
-q=s.pH()
+q=s.pG()
 o=p.db
 o.e=t.L.a(q)
 o.f=q.length},
@@ -10850,7 +10850,7 @@ A.tl.prototype={
 $1(a){return t.cc.a(J.d6(t.j.a(a),0))},
 $S:117}
 A.te.prototype={
-$1(a){return this.a.pA()},
+$1(a){return this.a.pz()},
 $S:35}
 A.tf.prototype={
 $1(a){var s=A.eB(new A.hg("Redirect limit exceeded",this.a.d.x1),null),r=new A.v($.A,t.iC)
@@ -11300,8 +11300,8 @@ return r.aJ(new A.rg(s,q,o.c,o.d,o.e,o.f,o.r,a),new A.rh(s,a,p),t.zb)},
 $S:193}
 A.rg.prototype={
 $1(a){var s,r,q,p,o,n,m=this,l=m.a;--l.z
-a.gev().gqk()
-a.pV(B.fj,!0)
+a.gev().gqj()
+a.pU(B.fj,!0)
 s=m.b
 r=A.C2(l.a,a,s,!1,l.e)
 q=l.d&&!m.c.e
@@ -11389,7 +11389,7 @@ r=a.a
 q=s.j(0,r)
 if(q!=null){q.jO(a)
 if(q.gF(0))s.E(0,r)}},
-fk(a){var s,r,q=this.c.gpO()
+fk(a){var s,r,q=this.c.gpN()
 q=A.af(q,A.j(q).i("m.E"))
 s=q.length
 r=0
@@ -11678,7 +11678,7 @@ n=a4.w
 if(n<=199||n===204||n===304)a4.cy=!0
 a4.e=10
 break
-case 10:n=a4.gpP()
+case 10:n=a4.gpO()
 n.toString
 a4.fx=A.C4(n,80,a5)
 n=(k.bi(0,65)&127)<26?k.ln(0,32):k
@@ -11763,7 +11763,7 @@ a4.c=j
 a0=n-j
 a1=a4.db
 if(a1>=0&&a0>a1)a0=a1
-a2=l.gaq(l).dE(0,l.gq8(l).d4(0,a4.c),a0)
+a2=l.gaq(l).dE(0,l.gq7(l).d4(0,a4.c),a0)
 n=a4.k3
 n.toString
 j=A.j(n)
@@ -11809,7 +11809,7 @@ q.k2.A()
 return}if(!q.cx&&q.ay===-1)q.e=25
 else{q.e=27
 q.h1(new A.b6("Connection closed before full body was received",p))}q.k2.A()},
-gpP(){switch(this.ax){case 1:return"1.0"
+gpO(){switch(this.ax){case 1:return"1.0"
 case 2:return"1.1"}return null},
 e9(){var s=this
 if(s.e===26)return
@@ -12049,7 +12049,7 @@ gaV(a){var s=a.length
 if(s===1){if(0>=s)return A.d(a,0)
 return a[0]}if(s===0)throw A.a(A.as())
 throw A.a(A.iq())},
-pE(a,b,c){a.$flags&1&&A.L(a,18)
+pD(a,b,c){a.$flags&1&&A.L(a,18)
 A.bE(b,c,a.length)
 a.splice(b,c-b)},
 a5(a,b,c,d,e){var s,r,q,p,o
@@ -12136,7 +12136,7 @@ $iI:1,
 $im:1,
 $if:1}
 J.kN.prototype={
-pM(a){var s,r,q
+pL(a){var s,r,q
 if(!Array.isArray(a))return null
 s=a.$flags|0
 if((s&4)!==0)r="const, "
@@ -12168,7 +12168,7 @@ if(this.ghA(a))return-1
 return 1}return 0}else if(isNaN(a)){if(isNaN(b))return 0
 return 1}else return-1},
 ghA(a){return a===0?1/a<0:a<0},
-pK(a){var s
+pJ(a){var s
 if(a>=-2147483648&&a<=2147483647)return a|0
 if(isFinite(a)){s=a<0?Math.ceil(a):Math.floor(a)
 return s+0}throw A.a(A.X(""+a+".toInt()"))},
@@ -12950,12 +12950,12 @@ A.kQ.prototype={
 gpd(){var s=this.a
 if(s instanceof A.dL)return s
 return this.a=new A.dL(A.G(s))},
-gpt(){var s,r,q,p,o,n=this
-if(n.c===1)return B.bP
+gps(){var s,r,q,p,o,n=this
+if(n.c===1)return B.bO
 s=n.d
 r=J.a3(s)
 q=r.gk(s)-J.av(n.e)-n.f
-if(q===0)return B.bP
+if(q===0)return B.bO
 p=[]
 for(o=0;o<q;++o)p.push(r.j(s,o))
 p.$flags=3
@@ -13613,7 +13613,7 @@ return!1}if(0>=p.length)return A.d(p,-1)
 o.a=p.pop()
 m=1
 continue}throw A.a(A.J("sync*"))}return!1},
-q1(a){var s,r,q=this
+q0(a){var s,r,q=this
 if(a instanceof A.hN){s=a.a()
 r=q.e
 if(r==null)r=q.e=[]
@@ -13829,7 +13829,7 @@ A.d2.prototype={
 pc(a){if((this.c&15)!==6)return!0
 return this.b.b.hN(t.gN.a(this.d),a.a,t.w,t.K)},
 oM(a){var s,r=this,q=r.e,p=null,o=t.A,n=t.K,m=a.a,l=r.b.b
-if(t.nW.b(q))p=l.pG(q,m,a.b,o,n,t.l)
+if(t.nW.b(q))p=l.pF(q,m,a.b,o,n,t.l)
 else p=l.hN(t.h_.a(q),m,o,n)
 try{o=r.$ti.i("2/").a(p)
 return o}catch(s){if(t.bs.b(A.a5(s))){if((r.c&1)!==0)throw A.a(A.ab("The error handler of Future.then must return a value of the returned future's type","onError"))
@@ -14827,7 +14827,7 @@ hN(a,b,c,d){c.i("@<0>").B(d).i("1(2)").a(a)
 d.a(b)
 if($.A===B.C)return a.$1(b)
 return A.D5(null,null,this,a,b,c,d)},
-pG(a,b,c,d,e,f){d.i("@<0>").B(e).B(f).i("1(2,3)").a(a)
+pF(a,b,c,d,e,f){d.i("@<0>").B(e).B(f).i("1(2,3)").a(a)
 e.a(b)
 f.a(c)
 if($.A===B.C)return a.$2(b,c)
@@ -14847,7 +14847,7 @@ A.jc.prototype={
 gk(a){return this.a},
 gF(a){return this.a===0},
 gab(){return new A.fr(this,A.j(this).i("fr<1>"))},
-gpO(){var s=A.j(this)
+gpN(){var s=A.j(this)
 return A.l1(new A.fr(this,s.i("fr<1>")),new A.rN(this),s.c,s.y[1])},
 W(a){var s,r
 if(typeof a=="string"&&a!=="__proto__"){s=this.b
@@ -15740,7 +15740,7 @@ return J.cP(B.i.gaq(s),s.byteOffset,a)}}
 A.lX.prototype={
 m(a,b){t.L.a(b)
 this.iz(b,0,J.av(b),!1)},
-A(){this.iz(B.bQ,0,0,!0)}}
+A(){this.iz(B.bP,0,0,!0)}}
 A.lU.prototype={
 iz(a,b,c,d){var s,r,q="Stream is already closed",p=this.b.jT(t.L.a(a),b,c,d)
 if(p!=null){s=this.a
@@ -15872,7 +15872,7 @@ q=A.B6(a,r,o.gj2())
 throw A.a(q)}},
 kx(a){var s,r,q=this
 if(typeof a=="number"){if(!isFinite(a))return!1
-q.pT(a)
+q.pS(a)
 return!0}else if(a===!0){q.aU("true")
 return!0}else if(a===!1){q.aU("false")
 return!0}else if(a==null){q.aU("null")
@@ -15880,23 +15880,23 @@ return!0}else if(typeof a=="string"){q.aU('"')
 q.ky(a)
 q.aU('"')
 return!0}else if(t.j.b(a)){q.fh(a)
-q.pR(a)
+q.pQ(a)
 s=q.a
 if(0>=s.length)return A.d(s,-1)
 s.pop()
 return!0}else if(t.G.b(a)){q.fh(a)
-r=q.pS(a)
+r=q.pR(a)
 s=q.a
 if(0>=s.length)return A.d(s,-1)
 s.pop()
 return r}else return!1},
-pR(a){var s,r,q=this
+pQ(a){var s,r,q=this
 q.aU("[")
 s=J.a3(a)
 if(s.gaG(a)){q.f1(s.j(a,0))
 for(r=1;r<s.gk(a);++r){q.aU(",")
 q.f1(s.j(a,r))}}q.aU("]")},
-pS(a){var s,r,q,p,o,n=this,m={}
+pR(a){var s,r,q,p,o,n=this,m={}
 if(a.gF(a)){n.aU("{}")
 return!0}s=a.gk(a)*2
 r=A.bh(s,null,!1,t.X)
@@ -15923,7 +15923,7 @@ $S:49}
 A.uM.prototype={
 gj2(){var s=this.c
 return s instanceof A.a9?s.p(0):null},
-pT(a){this.c.bP(B.h.p(a))},
+pS(a){this.c.bP(B.h.p(a))},
 aU(a){this.c.bP(a)},
 f2(a,b,c){this.c.bP(B.a.t(a,b,c))},
 af(a){this.c.af(a)}}
@@ -16446,8 +16446,8 @@ $0(){var s=this
 return A.i(A.ab("("+s.a+", "+s.b+", "+s.c+", "+s.d+", "+s.e+", "+s.f+", "+s.r+", "+s.w+")",null))},
 $S:40}
 A.bC.prototype={
-gpJ(){if(this.c)return B.by
-return A.oe(0,B.h.pK(0-A.bD(this).getTimezoneOffset()*60))},
+gpI(){if(this.c)return B.by
+return A.oe(0,B.h.pJ(0-A.bD(this).getTimezoneOffset()*60))},
 a9(a,b){if(b==null)return!1
 return b instanceof A.bC&&this.a===b.a&&this.b===b.b&&this.c===b.c},
 gS(a){return A.iH(this.a,this.b,B.V,B.V)},
@@ -17080,15 +17080,15 @@ A.bE(b,c,J.av(a))
 try{n.d=!1
 s=A.Jw(a,b,c)
 q=n.a
-q.pv(s.a,s.b,c-(b-s.b))
-for(p=n.b;;){r=q.qa(!1)
+q.pu(s.a,s.b,c-(b-s.b))
+for(p=n.b;;){r=q.q9(!1)
 if(r==null)break
 p.m(0,r)}}catch(o){n.c=!0
 throw o}},
 A(){var s,r,q,p,o=this
 if(o.c)return
-if(o.d)o.a.pv(B.bQ,0,0)
-try{for(r=o.b,q=o.a;;){s=q.q9(!0)
+if(o.d)o.a.pu(B.bP,0,0)
+try{for(r=o.b,q=o.a;;){s=q.q8(!0)
 if(s==null)break
 r.m(0,s)}}catch(p){o.c=!0
 throw p}o.c=!0
@@ -17133,9 +17133,9 @@ l.scW(k)
 k=m.k1
 k.toString
 s=k
-s.q7()
-s.qg(m.gny())
-s.qf(m.gn0())
+s.q6()
+s.qf(m.gny())
+s.qe(m.gn0())
 l=m.a
 l.shJ(!0)
 l.skv(!1)
@@ -17252,7 +17252,7 @@ return A.D($async$bS,r)},
 nz(){var s,r,q,p=this
 p.ax=202
 if(p.fy){p.fy=!1
-try{p.k1.pU()
+try{p.k1.pT()
 A.iU(B.by,new A.uR(p))}catch(q){s=A.a5(q)
 r=A.ak(q)
 p.b.b1(s,r)}}},
@@ -17317,27 +17317,27 @@ break
 case 6:case 1:return A.C(q,r)
 case 2:return A.B(o.at(-1),r)}})
 return A.D($async$bV,r)},
-nn(a){if(!this.cy)return this.a.qc(a)
+nn(a){if(!this.cy)return this.a.qb(a)
 else return null},
 h0(){var s,r=this
 if(r.ax===203)return
 s=r.k1.gjH()
 if(2>=s.length)return A.d(s,2)
-if(s[2].ql(r.gnm()).ap(0,0))r.fx.b=!1
+if(s[2].qk(r.gnm()).ap(0,0))r.fx.b=!1
 else r.a.shJ(!1)},
 ha(){var s,r
 if(this.db)return
 s=this.k1.gjH()
 if(3>=s.length)return A.d(s,3)
 r=this.a
-if(s[3].qd(r))r.skv(!0)},
+if(s[3].qc(r))r.skv(!0)},
 jc(){},
 h2(){},
 el(){var s=0,r=A.E(t.hs),q,p=this,o,n,m,l,k,j
 var $async$el=A.F(function(a,b){if(a===1)return A.B(b,r)
 for(;;)A:switch(s){case 0:l=p.ax
 k=A.bh(10,null,!1,t.A)
-B.b.h(k,0,p.k1.pZ())
+B.b.h(k,0,p.k1.pY())
 B.b.h(k,1,l!==202)
 o=p.k1.gjH()
 for(l=o.length,n=0;n<4;++n){m=2*n
@@ -17598,7 +17598,7 @@ do{s=p.getUint32(l*4,o)
 n&2&&A.L(q)
 if(!(l<m))return A.d(q,l)
 q[l]=s;++l}while(l<m)
-r.pN(q)},
+r.pM(q)},
 A(){var s,r,q,p,o,n,m,l,k,j=this
 if(j.w)return
 j.w=!0
@@ -17692,7 +17692,7 @@ q=new Uint8Array(64)
 p=new Uint32Array(16)
 return new A.jx(s,r,a,B.bw,J.yv(B.i.gaq(q)),q,p,8)}}
 A.mJ.prototype={
-pN(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=a.length
+pM(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=a.length
 if(15>=b)return A.d(a,15)
 s=this.z
 r=this.y
@@ -17819,7 +17819,7 @@ $1(a){var s,r,q=this.a.b,p=this.b,o=p.y,n=o-1
 if(n<1)n=1
 s=q.b6(n,o+1)
 o=p.au("i")
-n=q.e0(B.av,B.dR,t.qG)
+n=q.e0(B.av,B.dQ,t.qG)
 r=p.fr
 if(r==null)r=p.dy
 return A.eS(p.gar(),null,o,s,null,n,p.f,q,a,r,null)},
@@ -17830,7 +17830,7 @@ if(l<1)l=1
 s=o.b6(l,m+1)
 m=n.au("i")
 l=o.bg(B.iW,t.c)
-r=o.e0(B.av,B.dR,t.qG)
+r=o.e0(B.av,B.dQ,t.qG)
 q=n.fr
 if(q==null)q=n.dy
 p=n.gar()
@@ -18121,10 +18121,6 @@ A.f3.prototype={
 K(){return"Sex."+this.b}}
 A.cV.prototype={
 K(){return"RegionId."+this.b},
-gpr(){var s,r=this
-A:{if(B.u===r||B.t===r||B.q===r){s="the "+r.c
-break A}if(B.o===r||B.p===r||B.r===r){s=r.c
-break A}s=null}return s},
 gcp(){switch(this.a){case 0:var s=B.ai
 break
 case 1:s=B.ah
@@ -18206,7 +18202,7 @@ else{q=q.b
 q=q!=null?A.HT(q):A.k3(p)}s.push(new A.cH(p,q))}o.f!==$&&A.k1()
 o.f=s
 n=s}return n},
-ps(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=this,c="first_arrow",b=d.a,a=A.Jd(b),a0=A.yq(b),a1=b.ay===0&&b.b.R(B.W)
+pr(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=this,c="first_arrow",b=d.a,a=A.Jd(b),a0=A.yq(b),a1=b.ay===0&&b.b.R(B.W)
 if(a1&&!b.d){d.dq(a0,0,!1,c)
 if(d.fv())return
 if(!d.fP(a0))a0=A.yq(b)}s=++b.ay
@@ -18388,7 +18384,7 @@ else f=p
 j.df(b,a,-1,B.ck,l,m,r,f)
 if(p==="bite")B.b.m(i.ax,A.e([A.zI(l,e,20),3],t.t))
 if(p==="maul"&&!i.at)i.as=!0
-if(A.qg(h.b)===B.cf)h.spI(Math.min(h.z+1,3))
+if(A.qg(h.b)===B.cf)h.spH(Math.min(h.z+1,3))
 j.iX(b)},
 iC(a,b){return this.iD(a,b,!1)},
 nG(a){var s,r,q=null
@@ -18799,7 +18795,7 @@ if(r.y)o.h(0,"charged",!0)
 q=r.z
 if(q>0)o.h(0,"tears",q)
 return o},
-spI(a){this.z=A.h(a)}}
+spH(a){this.z=A.h(a)}}
 A.cd.prototype={
 l(){var s,r=this,q=A.o(t.N,t.X)
 q.h(0,"round",r.a)
@@ -19699,7 +19695,7 @@ if(p===46)l=o==null||l.bN(o)||o===46
 else l=!1
 if(l)return!0
 return!1},
-pD(a,b){var s,r,q,p,o,n,m,l=this,k='Unable to find a path to "',j=b==null
+pC(a,b){var s,r,q,p,o,n,m,l=this,k='Unable to find a path to "',j=b==null
 if(j&&l.a.aT(a)<=0)return l.dR(a)
 if(j){j=l.b
 b=j==null?A.Ds():j}else b=l.jw(b)
@@ -19756,12 +19752,12 @@ j.pop()
 B.b.m(j,"")}r.b=""
 r.kk()
 return r.p(0)},
-pC(a){return this.pD(a,null)},
+pB(a){return this.pC(a,null)},
 kd(a){var s,r,q=this,p=A.CZ(a)
 if(p.gaL()==="file"&&q.a===$.i0())return p.p(0)
 else if(p.gaL()!=="file"&&p.gaL()!==""&&q.a!==$.i0())return p.p(0)
 s=q.dR(q.a.hG(A.CZ(p)))
-r=q.pC(s)
+r=q.pB(s)
 return q.hX(0,r).length>q.hX(0,s).length?s:r}}
 A.o2.prototype={
 $1(a){return A.G(a)!==""},
@@ -20032,7 +20028,7 @@ if(t._.b(r))return r.a1(s,t.q)
 return s.$1(r)},
 $S:9}
 A.vK.prototype={
-$1(a){return t.q.a(a).jK(B.bQ)},
+$1(a){return t.q.a(a).jK(B.bP)},
 $S:227}
 A.dg.prototype={
 G(a,b,c,d){if(!B.b.C(B.k7,b.toUpperCase()))throw A.a(A.Z(b,"verb","expected a valid HTTP method"))
@@ -20717,8 +20713,8 @@ return l},
 kc(a,b){var s=this.ni(a,b,1,!1,!0)
 if(s.length===0)throw A.a(A.Z(a,"sql","Must contain an SQL statement."))
 return B.b.gP(s)},
-pu(a){return this.kc(a,!1)},
-av(a,b){var s,r=this.pu(a)
+pt(a){return this.kc(a,!1)},
+av(a,b){var s,r=this.pt(a)
 try{s=r
 if(s.c.d)A.i(A.J(u.G))
 s.dB()
@@ -20807,7 +20803,7 @@ for(n=0;n<q;++n)o.push(l.no(n))
 B.b.m(k,o)}if(p!==0?p!==101:j)A.na(l.b,p,"selecting from statement",l.d,l.e)
 m=l.gmh()
 l.gnK()
-j=new A.lo(k,m,B.kT)
+j=new A.lo(k,m,B.kS)
 j.mf()
 return j},
 no(a){var s,r,q,p,o=this.a,n=o.c
@@ -20879,7 +20875,7 @@ else throw A.a(A.iY(14))
 return new A.hJ(new A.mn(this,r,(b&8)!==0),0)},
 kG(a){}}
 A.mn.prototype={
-pz(a,b){var s,r=this.a.d.j(0,this.b)
+py(a,b){var s,r=this.a.d.j(0,this.b)
 if(r==null||r.b<=b)return 0
 s=Math.min(a.length,r.b-b)
 B.i.a5(a,0,s,J.cP(B.i.gaq(r.a),0,r.b),b)
@@ -20948,7 +20944,7 @@ A.fe.prototype={}
 A.kj.prototype={}
 A.ki.prototype={
 gkD(){return 0},
-hT(a,b){var s=this.pz(a,b),r=a.length
+hT(a,b){var s=this.py(a,b),r=a.length
 if(s<r){B.i.dL(a,s,r,0)
 throw A.a(B.rh)}},
 $ilL:1}
@@ -21758,7 +21754,7 @@ A.h(c)
 s=this.a
 r=s.a
 r===$&&A.c2()
-s.d.b.j(0,A.h(r.d.sqlite3_user_data(a))).gqn().$2(new A.ff(),new A.hu(s.a,b,c))},
+s.d.b.j(0,A.h(r.d.sqlite3_user_data(a))).gqm().$2(new A.ff(),new A.hu(s.a,b,c))},
 $C:"$3",
 $R:3,
 $S:38}
@@ -21770,7 +21766,7 @@ A.h(c)
 s=this.a
 r=s.a
 r===$&&A.c2()
-s.d.b.j(0,A.h(r.d.sqlite3_user_data(a))).gqp().$2(new A.ff(),new A.hu(s.a,b,c))},
+s.d.b.j(0,A.h(r.d.sqlite3_user_data(a))).gqo().$2(new A.ff(),new A.hu(s.a,b,c))},
 $C:"$3",
 $R:3,
 $S:38}
@@ -21782,7 +21778,7 @@ A.h(c)
 s=this.a
 r=s.a
 r===$&&A.c2()
-s.d.b.j(0,A.h(r.d.sqlite3_user_data(a))).gqo().$2(new A.ff(),new A.hu(s.a,b,c))},
+s.d.b.j(0,A.h(r.d.sqlite3_user_data(a))).gqn().$2(new A.ff(),new A.hu(s.a,b,c))},
 $C:"$3",
 $R:3,
 $S:38}
@@ -21792,7 +21788,7 @@ A.h(a)
 s=this.a
 r=s.a
 r===$&&A.c2()
-s.d.b.j(0,A.h(r.d.sqlite3_user_data(a))).gqm().$1(new A.ff())},
+s.d.b.j(0,A.h(r.d.sqlite3_user_data(a))).gql().$1(new A.ff())},
 $S:18}
 A.uv.prototype={
 $1(a){var s,r
@@ -21800,7 +21796,7 @@ A.h(a)
 s=this.a
 r=s.a
 r===$&&A.c2()
-s.d.b.j(0,A.h(r.d.sqlite3_user_data(a))).gqq().$1(new A.ff())},
+s.d.b.j(0,A.h(r.d.sqlite3_user_data(a))).gqp().$1(new A.ff())},
 $S:18}
 A.uw.prototype={
 $1(a){this.a.d.b.E(0,A.h(a))},
@@ -21815,7 +21811,7 @@ A.h(e)
 s=this.b
 r=A.z7(s,c,b)
 q=A.z7(s,e,d)
-return this.a.d.b.j(0,a).gq2().$2(r,q)},
+return this.a.d.b.j(0,a).gq1().$2(r,q)},
 $C:"$5",
 $R:5,
 $S:56}
@@ -21863,13 +21859,13 @@ $S:166}
 A.uC.prototype={
 $2(a,b){A.h(a)
 A.h(b)
-return this.a.d.r.j(0,a).gq6().$1(b)},
+return this.a.d.r.j(0,a).gq5().$1(b)},
 $S:6}
 A.uD.prototype={
 $3(a,b,c){A.h(a)
 A.h(b)
 A.h(c)
-return this.a.d.r.j(0,a).gq4().$2(b,c)},
+return this.a.d.r.j(0,a).gq3().$2(b,c)},
 $C:"$3",
 $R:3,
 $S:37}
@@ -22135,8 +22131,8 @@ return A.q(q.f0(a,b,new A.nw(q,a),c,d,t.H),$async$eH)
 case 2:q.z.bC(0,new A.nx(a))
 return A.C(null,r)}})
 return A.D($async$eH,r)},
-f0(a,b,c,d,e,f){return this.pQ(a,b,f.i("0()").a(c),d,e,f,f)},
-pQ(a,b,c,d,e,f,g){var s=0,r=A.E(g),q,p=this,o
+f0(a,b,c,d,e,f){return this.pP(a,b,f.i("0()").a(c),d,e,f,f)},
+pP(a,b,c,d,e,f,g){var s=0,r=A.E(g),q,p=this,o
 var $async$f0=A.F(function(h,i){if(h===1)return A.B(i,r)
 for(;;)switch(s){case 0:o=t.qX
 s=3
@@ -22260,7 +22256,7 @@ if(n.e<=l)n.cO()
 s=A.e([],t.t)
 r=n.d
 q=r.j(0,a)
-q=J.a6(q==null?B.bQ:q)
+q=J.a6(q==null?B.bP:q)
 while(q.n()){p=q.gq()
 if(p>l)s.push(p)}o=s.length<n.a
 if(o)B.b.m(s,m)
@@ -22277,8 +22273,8 @@ if(typeof s!=="number")return s.c7()
 return s<=this.a},
 $S:172}
 A.qW.prototype={
-bO(a,b){return this.pF(b.i("U<0>()").a(a),b,b)},
-pF(a,b,c){var s=0,r=A.E(c),q,p=2,o=[],n=[],m=this,l,k
+bO(a,b){return this.pE(b.i("U<0>()").a(a),b,b)},
+pE(a,b,c){var s=0,r=A.E(c),q,p=2,o=[],n=[],m=this,l,k
 var $async$bO=A.F(function(d,e){if(d===1){o.push(e)
 s=p}for(;;)switch(s){case 0:k=m.c
 s=k<m.a?3:5
@@ -22393,7 +22389,7 @@ ph(a,b,c,d){var s,r,q,p,o=this.a.a.av("SELECT id, data, updated_at FROM characte
 for(s=o.d,r=t.X,q=-1;++q,q<s.length;){p=A.eV(s[q],!1,r)
 p.$flags=3
 n.push(this.du(new A.aZ(o,p)))}return n},
-pL(){var s,r,q,p,o,n,m,l,k,j=this,i=j.a.a.av("SELECT id, updated_at, rating, level FROM characters ORDER BY rating DESC, level DESC, id ASC LIMIT ?",[50]),h=j.b,g=t.EN
+pK(){var s,r,q,p,o,n,m,l,k,j=this,i=j.a.a.av("SELECT id, updated_at, rating, level FROM characters ORDER BY rating DESC, level DESC, id ASC LIMIT ?",[50]),h=j.b,g=t.EN
 j.b=A.o(t.s1,g)
 for(s=i.d,r=t.X,q=-1;++q,q<s.length;){p=A.eV(s[q],!1,r)
 p.$flags=3
@@ -22579,15 +22575,15 @@ s=A.i(p)}else s=q
 return s},
 ob(a){return this.a.b.ac(new A.ot(this,a),t.ey)},
 pn(a,b){return this.a.b.ac(new A.oB(this,a,b),t.R)},
-q5(a,b,c,d,e,f,g){return this.a.b.ac(new A.ov(this,e,a,f,g,b,c,d),t.H)},
+q4(a,b,c,d,e,f,g){return this.a.b.ac(new A.ov(this,e,a,f,g,b,c,d),t.H)},
 oa(a){return this.a.b.ac(new A.os(this,a),t.R)},
 lv(a){return this.a.b.ac(new A.oG(this,a),t.R)},
 pm(a,b){return this.a.b.ac(new A.oA(this,a,b),t.oe)},
 oF(a,b){return this.a.b.ac(new A.ox(this,a,b),t.R)},
 oT(a){return this.a.b.ac(new A.oy(this,a),t.dV)},
 oo(a,b){return this.a.b.ac(new A.ow(this,a,b),t.fn)},
-py(a){return this.a.b.ac(new A.oD(this,a),t.jz)},
-pw(a,b){return this.a.b.ac(new A.oC(this,a,b),t.zF)},
+px(a){return this.a.b.ac(new A.oD(this,a),t.jz)},
+pv(a,b){return this.a.b.ac(new A.oC(this,a,b),t.zF)},
 bn(a){var s=this.c.cN(a.a)
 if(s==null)throw A.a(B.eP)
 return s},
@@ -22784,7 +22780,7 @@ m.ry=n+B.c.ag(3e5,s.c.a)
 o=l.to
 B.b.k_(o,0,new A.de(p,n,A.hX(m),h,f))
 k=o.length
-if(k>20)B.b.pE(o,20,k);++l.x1
+if(k>20)B.b.pD(o,20,k);++l.x1
 o=A.hX(l)
 a.bE(m,n)
 a.bE(l,n)
@@ -22813,7 +22809,7 @@ A.oD.prototype={
 $0(){var s,r,q,p,o,n=this.a,m=n.bn(this.b),l=n.aN(),k=A.cw(m,l)
 n.bw(m,k,l.a)
 s=n.c
-r=s.pL()
+r=s.pK()
 n=n.bG(k,l)
 q=A.e([],t.e9)
 for(p=0;p<r.length;p=o){o=p+1
@@ -22900,7 +22896,7 @@ n=A.jT(l,"oldPassword")
 m=p.c
 s=4
 return A.q(p.b.dG(j,o,new A.vW(m,j,o),A.jT(l,"newPassword"),n,k),$async$$1)
-case 4:if(m!=null)m.qj(j.a)
+case 4:if(m!=null)m.qi(j.a)
 q=A.hh(204,null,null,null,A.t(["cache-control","no-store"],t.N,t.K))
 s=1
 break
@@ -22973,7 +22969,7 @@ $S:69}
 A.wj.prototype={
 $1(a){var s,r,q=t.z.a(a).b.a.j(0,"account")
 q.toString
-s=this.a.pw(t.b.a(q),this.b)
+s=this.a.pv(t.b.a(q),this.b)
 q=t.N
 r=A.b0(s.a.l(),q,t.X)
 r.h(0,"profile",s.b.l())
@@ -22982,7 +22978,7 @@ $S:3}
 A.wq.prototype={
 $1(a){var s,r,q=t.z.a(a).b.a.j(0,"account")
 q.toString
-s=this.a.py(t.b.a(q))
+s=this.a.px(t.b.a(q))
 q=t.N
 r=A.b0(s.a.l(),q,t.X)
 r.h(0,"ranking",s.b.l())
@@ -23324,7 +23320,7 @@ var $async$$1=A.F(function(b,c){if(b===1)return A.B(c,r)
 for(;;)switch(s){case 0:m=A
 s=3
 return A.q(A.aB(a),$async$$1)
-case 3:o=m.ca(c,"mount",B.bO,t.kx)
+case 3:o=m.ca(c,"mount",B.bQ,t.kx)
 n=a.b.a.j(0,"account")
 n.toString
 q=p.a.$1(p.b.al(t.b.a(n),new A.wL(o)))
@@ -23659,7 +23655,7 @@ var $async$$1=A.F(function(b,c){if(b===1)return A.B(c,r)
 for(;;)switch(s){case 0:j=A
 s=3
 return A.q(A.aB(a),$async$$1)
-case 3:l=j.ca(c,"pack",B.e0,t.sC)
+case 3:l=j.ca(c,"pack",B.e_,t.sC)
 k=a.b.a.j(0,"account")
 k.toString
 t.b.a(k)
@@ -23669,7 +23665,7 @@ s=1
 break}n=p.b
 n.bn(k)
 s=4
-return A.q(o.pW(k,l),$async$$1)
+return A.q(o.pV(k,l),$async$$1)
 case 4:m=c
 o=t.N
 k=A.b0(n.d8(k).l(),o,t.X)
@@ -23692,7 +23688,7 @@ if(o==null)o=A.i(B.ci)
 n=A.H2(a).a.j(0,"id")
 n.toString
 s=3
-return A.q(o.q3(l,n),$async$$1)
+return A.q(o.q2(l,n),$async$$1)
 case 3:m=c
 n=t.N
 l=A.b0(p.b.d8(l).l(),n,t.X)
@@ -23712,7 +23708,7 @@ return A.q(A.k0(a,262144),$async$$1)
 case 3:o=c
 n=p.a
 if(n==null)n=A.i(B.ci)
-n.qe(o,a.a.gc9().a.j(0,"stripe-signature"))
+n.qd(o,a.a.gc9().a.j(0,"stripe-signature"))
 q=A.bj(B.k.Z(B.kL,null),A.t(["content-type","application/json; charset=utf-8","cache-control","no-store"],t.N,t.K))
 s=1
 break
@@ -23833,10 +23829,10 @@ K(){return"MailKind."+this.b}}
 A.yO.prototype={}
 A.yU.prototype={
 $0(){var s=this.a,r=this.b,q=""+r.d,p=this.c.a,o=s.a,n=t.N
-return s.b.q0("POST","/v1/checkout/sessions",t.U.a(A.t(["mode","payment","line_items[0][quantity]","1","line_items[0][price_data][currency]","EUR".toLowerCase(),"line_items[0][price_data][unit_amount]",""+r.e,"line_items[0][price_data][product_data][name]",r.c+": "+q+" pearls","client_reference_id",p,"metadata[product]","wekings_pearls","metadata[account]",p,"metadata[pack]",r.b,"metadata[pearls]",q,"success_url",A.w(o.gpx())+"/pearls?order={CHECKOUT_SESSION_ID}","cancel_url",A.w(o.gpx())+"/pearls"],n,n)))},
+return s.b.q_("POST","/v1/checkout/sessions",t.U.a(A.t(["mode","payment","line_items[0][quantity]","1","line_items[0][price_data][currency]","EUR".toLowerCase(),"line_items[0][price_data][unit_amount]",""+r.e,"line_items[0][price_data][product_data][name]",r.c+": "+q+" pearls","client_reference_id",p,"metadata[product]","wekings_pearls","metadata[account]",p,"metadata[pack]",r.b,"metadata[pearls]",q,"success_url",A.w(o.gpw())+"/pearls?order={CHECKOUT_SESSION_ID}","cancel_url",A.w(o.gpw())+"/pearls"],n,n)))},
 $S:62}
 A.yT.prototype={
-$0(){return this.a.b.q_("GET","/v1/checkout/sessions/"+A.zv(2,this.b,B.D,!1))},
+$0(){return this.a.b.pZ("GET","/v1/checkout/sessions/"+A.zv(2,this.b,B.D,!1))},
 $S:62}
 A.qD.prototype={
 p(a){return"StripeFailure("+this.a+"): "+this.b},
@@ -24583,64 +24579,6 @@ B.iW=s([B.E,B.H,B.I,B.L],t.eO)
 B.dL=s(["Tam the Farmhand","Wren the Quick","Ned the Pilgrim","Hale the Drover"],t.s)
 B.iX=s([35,38,22,5,0],t.t)
 B.iY=s([B.R,B.a3],t.o)
-B.o=new A.cV("Norway",!0,0,"nordic")
-B.n=new A.bk("Weapon",2,"weapon")
-B.is=new A.V(B.o,B.n,B.R,"Stormcleaver","The smith put it out in a thunderstorm. The blade kept the lightning.",B.j,0,"stormcleaver")
-B.iu=new A.V(B.o,B.n,B.ae,"Winter's Reach","Its arrows arrive before the snow does.",B.l,1,"wintersReach")
-B.ia=new A.V(B.o,B.n,B.an,"Staff of the Nine Nights","One charm for each night without food, fire or sleep.",B.m,2,"nineNights")
-B.i9=new A.V(B.o,B.E,B.a2,"Helm of the Wolf Winter","The pack followed the first owner for three winters.",null,3,"wolfWinter")
-B.J=new A.bk("Ring",6,"ring")
-B.iz=new A.V(B.o,B.J,B.a3,"Ring of Nine","Each ninth morning it was heavier than before.",null,4,"ringOfNine")
-B.G=new A.bk("Amulet",7,"amulet")
-B.iV=new A.V(B.o,B.G,B.a4,"Raven Feather","The raven saw everything, and it forgot nothing.",null,5,"ravenFeather")
-B.ie=new A.V(B.o,B.H,B.an,"Bearskin of the Long Night","The bear slept through the dark. You can too.",null,6,"longNight")
-B.iQ=new A.V(B.o,B.I,B.a1,"Boots of the Frozen Sea","The sea stood still and let them pass.",null,7,"frozenSea")
-B.p=new A.cV("England",!0,1,"england")
-B.iF=new A.V(B.p,B.n,B.a1,"Barrow Blade","A king slept on it for a thousand years.",B.j,8,"barrowBlade")
-B.iE=new A.V(B.p,B.n,B.R,"Greenwood Longbow","It took from the rich, and it did not miss.",B.l,9,"greenwoodLongbow")
-B.im=new A.V(B.p,B.n,B.a2,"Hawthorn Crook","It flowers one time each winter.",B.m,10,"hawthornCrook")
-B.iH=new A.V(B.p,B.L,B.a1,"Gauntlets of the Round Hill","Twelve knights shook hands with them.",null,11,"roundHill")
-B.ij=new A.V(B.p,B.J,B.a5,"Ring of the White Hart","Nobody caught the hart. Many saw the land.",null,12,"whiteHart")
-B.iC=new A.V(B.p,B.G,B.a2,"Acorn of the King's Oak","The oak hid a king. It keeps its word.",null,13,"kingsOak")
-B.iK=new A.V(B.p,B.E,B.a4,"Crown of the Sleeping King","He dreams of battles, and the crown remembers them.",null,14,"sleepingKing")
-B.iS=new A.V(B.p,B.I,B.ao,"Boots of the Green Road","They leave the path when something is worth it.",null,15,"greenRoad")
-B.u=new A.cV("Sultanate",!0,2,"sultanate")
-B.i8=new A.V(B.u,B.n,B.R,"Sandstorm Scimitar","You hear the wind, and then it is over.",B.j,16,"sandstorm")
-B.iJ=new A.V(B.u,B.n,B.a5,"Falcon Bow of the Dunes","Two falcons lent it their eyes.",B.l,17,"falconBow")
-B.il=new A.V(B.u,B.n,B.an,"Lamp of the Last Oasis","The flame drinks sand and gives water.",B.m,18,"lastOasis")
-B.ik=new A.V(B.u,B.I,B.a5,"Boots of the Silk Road","They know the way. You only walk.",null,19,"silkRoad")
-B.iw=new A.V(B.u,B.J,B.a3,"Ring of the Caravan King","A thousand camels stopped when he raised his hand.",null,20,"caravanKing")
-B.iU=new A.V(B.u,B.G,B.ao,"Eye of the Simoom","What the storm buried, the eye still sees.",null,21,"simoom")
-B.iI=new A.V(B.u,B.H,B.ae,"Robe of the Evening Star","It shines first, and it is gone first.",null,22,"eveningStar")
-B.ic=new A.V(B.u,B.L,B.R,"Gloves of the Falconer","The falcon came back each time but one.",null,23,"falconer")
-B.r=new A.cV("Japan",!0,3,"japan")
-B.iy=new A.V(B.r,B.n,B.R,"Blade of the Autumn Moon","It cuts the leaf and leaves the branch asleep.",B.j,24,"autumnMoon")
-B.ih=new A.V(B.r,B.n,B.ae,"Bow of the Crane","A crane gave its feathers to thank an archer.",B.l,25,"craneBow")
-B.ix=new A.V(B.r,B.n,B.ae,"Fan of the Nine Tails","Count the foxes again. There is one less.",B.m,26,"nineTails")
-B.id=new A.V(B.r,B.H,B.a1,"Armour of the Red Maple","Each leaf stands for a battle without a retreat.",null,27,"redMaple")
-B.iq=new A.V(B.r,B.J,B.a4,"Ring of the Koi","The koi that swims up the waterfall becomes a dragon.",null,28,"koiRing")
-B.iB=new A.V(B.r,B.G,B.ao,"Bell of the Fox","It rings when something wants to be found.",null,29,"foxBell")
-B.iv=new A.V(B.r,B.E,B.a2,"Helm of the Thunder Drum","The drum beats, and the heart answers.",null,30,"thunderDrum")
-B.it=new A.V(B.r,B.L,B.a5,"Sleeves of the Falling Snow","The first flake falls, and the work is done.",null,31,"fallingSnow")
-B.t=new A.cV("Steppe",!0,4,"steppe")
-B.iT=new A.V(B.t,B.n,B.R,"Sabre of the Blue Sky","The sky has no walls, and the blade agrees.",B.j,32,"blueSky")
-B.iG=new A.V(B.t,B.n,B.a5,"Bow of the Endless Grass","Bent on horseback, and never in a camp.",B.l,33,"endlessGrass")
-B.iP=new A.V(B.t,B.n,B.a2,"Drum of the Thunder Herd","One beat, and the ground answers.",B.m,34,"thunderHerd")
-B.ii=new A.V(B.t,B.E,B.ao,"Helm of the Golden Eagle","From above, nothing stays hidden.",null,35,"goldenEagle")
-B.iR=new A.V(B.t,B.J,B.a3,"Ring of the Great Khan","Half a world paid him to see it.",null,36,"greatKhan")
-B.iA=new A.V(B.t,B.G,B.R,"Wolf Tooth of the Guard","The night guard never slept. The wolf neither.",null,37,"guardTooth")
-B.io=new A.V(B.t,B.H,B.an,"Coat of a Hundred Rivers","It drank from each river that its riders crossed.",null,38,"hundredRivers")
-B.ir=new A.V(B.t,B.I,B.a3,"Boots of the Open Gate","No city closed its gate in front of them.",null,39,"openGate")
-B.q=new A.cV("Native lands",!1,5,"native")
-B.iD=new A.V(B.q,B.n,B.a1,"Club of the Standing Bear","Who holds it does not step back.",B.j,40,"standingBear")
-B.ib=new A.V(B.q,B.n,B.R,"Bow of the Red Cedar","The tree chose the archer.",B.l,41,"redCedar")
-B.ig=new A.V(B.q,B.n,B.an,"Rattle of the Thunderbird","Shake it slowly. The rain listens.",B.m,42,"thunderbird")
-B.ip=new A.V(B.q,B.I,B.ae,"Moccasins of the Silent Snow","The snow keeps no track of them.",null,43,"silentSnow")
-B.iO=new A.V(B.q,B.J,B.a2,"Turquoise River Ring","A piece of the river that never dries.",null,44,"turquoiseRiver")
-B.iL=new A.V(B.q,B.G,B.a4,"Dreamwalker's Shell","Hold it to your ear and learn in your sleep.",null,45,"dreamwalker")
-B.iM=new A.V(B.q,B.E,B.a1,"Antler Hood of the First Hunt","The elder stag gave it, and asked for respect.",null,46,"firstHunt")
-B.iN=new A.V(B.q,B.L,B.ao,"Gloves of the Quiet River","What the river takes, these hands find again.",null,47,"quietRiver")
-B.b4=s([B.is,B.iu,B.ia,B.i9,B.iz,B.iV,B.ie,B.iQ,B.iF,B.iE,B.im,B.iH,B.ij,B.iC,B.iK,B.iS,B.i8,B.iJ,B.il,B.ik,B.iw,B.iU,B.iI,B.ic,B.iy,B.ih,B.ix,B.id,B.iq,B.iB,B.iv,B.it,B.iT,B.iG,B.iP,B.ii,B.iR,B.iA,B.io,B.ir,B.iD,B.ib,B.ig,B.ip,B.iO,B.iL,B.iM,B.iN],t.cw)
 B.ps=new A.k("cougar","Cougar")
 B.oj=new A.k("bear","Grizzly bear")
 B.p2=new A.k("wolf","Timber wolf")
@@ -24827,43 +24765,6 @@ B.oT=new A.k("leopard","Black leopard")
 B.jv=s([B.pO,B.pi,B.pS,B.p9,B.oq,B.od,B.q8,B.oT],t.I)
 B.jw=s(["Fjord raider","Pine wood robber","Ice coast pirate","Mountain pass thief","Outlawed oarsman","Barrow robber","Ship breaker","Reindeer thief","Winter outlaw","Snow road robber","Exiled whaler","Rune thief","Mine deserter"],t.s)
 B.jx=s([B.aE,B.as,B.at,B.aV,B.bu,B.aW,B.aF],A.Y("p<cx>"))
-B.fs=new A.ad(B.o,"Rune stone",'It says "Halvard was here", more or less.',0,"runeStone")
-B.fU=new A.ad(B.o,"Drinking horn","You cannot put it down until it is empty.",1,"drinkingHorn")
-B.fG=new A.ad(B.o,"Little longship","Carved on a long winter evening.",2,"littleLongship")
-B.fy=new A.ad(B.o,"Walrus tusk comb","A warrior with a beard owns two.",3,"tuskComb")
-B.fr=new A.ad(B.o,"Bear claw","The bear had nine more.",4,"bearClaw")
-B.fD=new A.ad(B.o,"Amber drop","The fly has the best seat since the ice.",5,"amberFly")
-B.fw=new A.ad(B.p,"Sealed charter","It gives somebody the right to something.",6,"waxCharter")
-B.fS=new A.ad(B.p,"Tin whistle","One note, and each dog in the shire comes.",7,"tinWhistle")
-B.fo=new A.ad(B.p,"Lion tile","The painter never saw a lion.",8,"lionTile")
-B.fI=new A.ad(B.p,"Pewter tankard","The dent has its own story.",9,"pewterTankard")
-B.fx=new A.ad(B.p,"Bone knight","He moves two steps and one aside.",10,"boneKnight")
-B.fJ=new A.ad(B.p,"Falcon bell","The falcon is somewhere above you.",11,"falconBell")
-B.fH=new A.ad(B.u,"Brass astrolabe","It shows the hour, the star and the way home.",12,"astrolabe")
-B.fP=new A.ad(B.u,"Star box","A thousand pieces of wood and no nail.",13,"starBox")
-B.fB=new A.ad(B.u,"Perfume flask","Roses, and a little smoke.",14,"perfumeFlask")
-B.fQ=new A.ad(B.u,"Spice pouch","Worth its weight in silver, and it makes you sneeze.",15,"spicePouch")
-B.fE=new A.ad(B.u,"Blue tile","A wall misses it.",16,"blueTile")
-B.fR=new A.ad(B.u,"Camel bell","The camel follows it. Or the other way around.",17,"camelBell")
-B.fp=new A.ad(B.r,"Paper crane","One of a thousand.",18,"paperCrane")
-B.fL=new A.ad(B.r,"Sake cup","Small, so that you fill it often.",19,"sakeCup")
-B.fX=new A.ad(B.r,"Fox mask","Nobody knows who wore it at the festival.",20,"foxMask")
-B.fq=new A.ad(B.r,"Wave fan","Open it, and you hear the sea.",21,"waveFan")
-B.fu=new A.ad(B.r,"Lacquer comb","Gold flowers that never fall.",22,"lacquerComb")
-B.fN=new A.ad(B.r,"Wooden koi","It swims only in good stories.",23,"woodenKoi")
-B.ft=new A.ad(B.t,"Knucklebones","Four sheep decide your luck.",24,"knucklebones")
-B.fM=new A.ad(B.t,"Horse-head fiddle","Two strings, and one of them gallops.",25,"horseFiddle")
-B.fA=new A.ad(B.t,"Felt horse","The first horse of every rider.",26,"feltHorse")
-B.fF=new A.ad(B.t,"Snuff bottle","You offer it before you talk.",27,"snuffBottle")
-B.fO=new A.ad(B.t,"Eagle hood","With it, the eagle thinks it is night.",28,"eagleHood")
-B.fv=new A.ad(B.t,"Silver buckle","The horse wears it better than you.",29,"silverBuckle")
-B.fK=new A.ad(B.q,"Beaded pouch","Each colour is a word.",30,"beadedPouch")
-B.fV=new A.ad(B.q,"Birch-bark canoe","The small one, for a small river.",31,"birchCanoe")
-B.fT=new A.ad(B.q,"Bone flute","The birds stop to listen.",32,"boneFlute")
-B.fW=new A.ad(B.q,"Painted pot","The lines go round and never end.",33,"paintedPot")
-B.fz=new A.ad(B.q,"Woven basket","It holds water. Try it.",34,"wovenBasket")
-B.fC=new A.ad(B.q,"Stone bear","It guards whoever carries it.",35,"stoneBear")
-B.dQ=s([B.fs,B.fU,B.fG,B.fy,B.fr,B.fD,B.fw,B.fS,B.fo,B.fI,B.fx,B.fJ,B.fH,B.fP,B.fB,B.fQ,B.fE,B.fR,B.fp,B.fL,B.fX,B.fq,B.fu,B.fN,B.ft,B.fM,B.fA,B.fF,B.fO,B.fv,B.fK,B.fV,B.fT,B.fW,B.fz,B.fC],t.cm)
 B.e6=new A.cT(0,"finish")
 B.cH=new A.cT(1,"quests")
 B.e7=new A.cT(2,"smith")
@@ -24871,8 +24772,66 @@ B.e8=new A.cT(3,"herbs")
 B.cI=new A.cT(4,"feast")
 B.e9=new A.cT(5,"heal")
 B.jy=s([B.e6,B.cH,B.e7,B.e8,B.cI,B.e9],A.Y("p<cT>"))
+B.n=new A.bk("Weapon",2,"weapon")
 B.O=new A.bk("Second hand",3,"offhand")
+B.J=new A.bk("Ring",6,"ring")
+B.G=new A.bk("Amulet",7,"amulet")
 B.jz=s([B.n,B.H,B.E,B.O,B.I,B.L,B.J,B.G],t.eO)
+B.o=new A.cV("Scandia",!0,0,"nordic")
+B.iF=new A.V(B.o,B.n,B.R,"Stormcleaver","The smith put it out in a thunderstorm. The blade kept the lightning.",B.j,0,"stormcleaver")
+B.ic=new A.V(B.o,B.n,B.ae,"Winter's Reach","Its arrows arrive before the snow does.",B.l,1,"wintersReach")
+B.im=new A.V(B.o,B.n,B.an,"Staff of the Nine Nights","One charm for each night without food, fire or sleep.",B.m,2,"nineNights")
+B.iq=new A.V(B.o,B.E,B.a2,"Helm of the Wolf Winter","The pack followed the first owner for three winters.",null,3,"wolfWinter")
+B.ik=new A.V(B.o,B.J,B.a3,"Ring of Nine","Each ninth morning it was heavier than before.",null,4,"ringOfNine")
+B.iB=new A.V(B.o,B.G,B.a4,"Raven Feather","The raven saw everything, and it forgot nothing.",null,5,"ravenFeather")
+B.ie=new A.V(B.o,B.H,B.an,"Bearskin of the Long Night","The bear slept through the dark. You can too.",null,6,"longNight")
+B.id=new A.V(B.o,B.I,B.a1,"Boots of the Frozen Sea","The sea stood still and let them pass.",null,7,"frozenSea")
+B.p=new A.cV("Albion",!0,1,"england")
+B.ij=new A.V(B.p,B.n,B.a1,"Barrow Blade","A king slept on it for a thousand years.",B.j,8,"barrowBlade")
+B.il=new A.V(B.p,B.n,B.R,"Greenwood Longbow","It took from the rich, and it did not miss.",B.l,9,"greenwoodLongbow")
+B.it=new A.V(B.p,B.n,B.a2,"Hawthorn Crook","It flowers one time each winter.",B.m,10,"hawthornCrook")
+B.iC=new A.V(B.p,B.L,B.a1,"Gauntlets of the Round Hill","Twelve knights shook hands with them.",null,11,"roundHill")
+B.iL=new A.V(B.p,B.J,B.a5,"Ring of the White Hart","Nobody caught the hart. Many saw the land.",null,12,"whiteHart")
+B.iP=new A.V(B.p,B.G,B.a2,"Acorn of the King's Oak","The oak hid a king. It keeps its word.",null,13,"kingsOak")
+B.iH=new A.V(B.p,B.E,B.a4,"Crown of the Sleeping King","He dreams of battles, and the crown remembers them.",null,14,"sleepingKing")
+B.iD=new A.V(B.p,B.I,B.ao,"Boots of the Green Road","They leave the path when something is worth it.",null,15,"greenRoad")
+B.q=new A.cV("Persia",!0,2,"sultanate")
+B.iT=new A.V(B.q,B.n,B.R,"Sandstorm Scimitar","You hear the wind, and then it is over.",B.j,16,"sandstorm")
+B.i9=new A.V(B.q,B.n,B.a5,"Falcon Bow of the Dunes","Two falcons lent it their eyes.",B.l,17,"falconBow")
+B.iy=new A.V(B.q,B.n,B.an,"Lamp of the Last Oasis","The flame drinks sand and gives water.",B.m,18,"lastOasis")
+B.iV=new A.V(B.q,B.I,B.a5,"Boots of the Silk Road","They know the way. You only walk.",null,19,"silkRoad")
+B.iS=new A.V(B.q,B.J,B.a3,"Ring of the Caravan King","A thousand camels stopped when he raised his hand.",null,20,"caravanKing")
+B.io=new A.V(B.q,B.G,B.ao,"Eye of the Simoom","What the storm buried, the eye still sees.",null,21,"simoom")
+B.ig=new A.V(B.q,B.H,B.ae,"Robe of the Evening Star","It shines first, and it is gone first.",null,22,"eveningStar")
+B.iO=new A.V(B.q,B.L,B.R,"Gloves of the Falconer","The falcon came back each time but one.",null,23,"falconer")
+B.u=new A.cV("Yamato",!0,3,"japan")
+B.ir=new A.V(B.u,B.n,B.R,"Blade of the Autumn Moon","It cuts the leaf and leaves the branch asleep.",B.j,24,"autumnMoon")
+B.ix=new A.V(B.u,B.n,B.ae,"Bow of the Crane","A crane gave its feathers to thank an archer.",B.l,25,"craneBow")
+B.iE=new A.V(B.u,B.n,B.ae,"Fan of the Nine Tails","Count the foxes again. There is one less.",B.m,26,"nineTails")
+B.iJ=new A.V(B.u,B.H,B.a1,"Armour of the Red Maple","Each leaf stands for a battle without a retreat.",null,27,"redMaple")
+B.ib=new A.V(B.u,B.J,B.a4,"Ring of the Koi","The koi that swims up the waterfall becomes a dragon.",null,28,"koiRing")
+B.ip=new A.V(B.u,B.G,B.ao,"Bell of the Fox","It rings when something wants to be found.",null,29,"foxBell")
+B.iR=new A.V(B.u,B.E,B.a2,"Helm of the Thunder Drum","The drum beats, and the heart answers.",null,30,"thunderDrum")
+B.ih=new A.V(B.u,B.L,B.a5,"Sleeves of the Falling Snow","The first flake falls, and the work is done.",null,31,"fallingSnow")
+B.r=new A.cV("Scythia",!0,4,"steppe")
+B.is=new A.V(B.r,B.n,B.R,"Sabre of the Blue Sky","The sky has no walls, and the blade agrees.",B.j,32,"blueSky")
+B.iv=new A.V(B.r,B.n,B.a5,"Bow of the Endless Grass","Bent on horseback, and never in a camp.",B.l,33,"endlessGrass")
+B.iM=new A.V(B.r,B.n,B.a2,"Drum of the Thunder Herd","One beat, and the ground answers.",B.m,34,"thunderHerd")
+B.iu=new A.V(B.r,B.E,B.ao,"Helm of the Golden Eagle","From above, nothing stays hidden.",null,35,"goldenEagle")
+B.iw=new A.V(B.r,B.J,B.a3,"Ring of the Great Khan","Half a world paid him to see it.",null,36,"greatKhan")
+B.i8=new A.V(B.r,B.G,B.R,"Wolf Tooth of the Guard","The night guard never slept. The wolf neither.",null,37,"guardTooth")
+B.iK=new A.V(B.r,B.H,B.an,"Coat of a Hundred Rivers","It drank from each river that its riders crossed.",null,38,"hundredRivers")
+B.iA=new A.V(B.r,B.I,B.a3,"Boots of the Open Gate","No city closed its gate in front of them.",null,39,"openGate")
+B.t=new A.cV("Vinland",!1,5,"native")
+B.ii=new A.V(B.t,B.n,B.a1,"Club of the Standing Bear","Who holds it does not step back.",B.j,40,"standingBear")
+B.iQ=new A.V(B.t,B.n,B.R,"Bow of the Red Cedar","The tree chose the archer.",B.l,41,"redCedar")
+B.iz=new A.V(B.t,B.n,B.an,"Rattle of the Thunderbird","Shake it slowly. The rain listens.",B.m,42,"thunderbird")
+B.iU=new A.V(B.t,B.I,B.ae,"Moccasins of the Silent Snow","The snow keeps no track of them.",null,43,"silentSnow")
+B.iI=new A.V(B.t,B.J,B.a2,"Turquoise River Ring","A piece of the river that never dries.",null,44,"turquoiseRiver")
+B.iN=new A.V(B.t,B.G,B.a4,"Dreamwalker's Shell","Hold it to your ear and learn in your sleep.",null,45,"dreamwalker")
+B.iG=new A.V(B.t,B.E,B.a1,"Antler Hood of the First Hunt","The elder stag gave it, and asked for respect.",null,46,"firstHunt")
+B.ia=new A.V(B.t,B.L,B.ao,"Gloves of the Quiet River","What the river takes, these hands find again.",null,47,"quietRiver")
+B.b4=s([B.iF,B.ic,B.im,B.iq,B.ik,B.iB,B.ie,B.id,B.ij,B.il,B.it,B.iC,B.iL,B.iP,B.iH,B.iD,B.iT,B.i9,B.iy,B.iV,B.iS,B.io,B.ig,B.iO,B.ir,B.ix,B.iE,B.iJ,B.ib,B.ip,B.iR,B.ih,B.is,B.iv,B.iM,B.iu,B.iw,B.i8,B.iK,B.iA,B.ii,B.iQ,B.iz,B.iU,B.iI,B.iN,B.iG,B.ia],t.cw)
 B.mP=new A.n("The stolen rune stone",B.d,null,null)
 B.n1=new A.n("Raven feathers in the snow",B.e,null,B.al)
 B.lM=new A.n("Robbers at the old mound",B.d,null,null)
@@ -24963,11 +24922,48 @@ B.pB=new A.k("GET","/api/duel/fight/<id>")
 B.q4=new A.k("GET","/api/ranking")
 B.pz=new A.k("GET","/api/character/<id>")
 B.jH=s([B.q_,B.ob,B.oz,B.pZ,B.oU,B.q7,B.on,B.p4,B.oO,B.pN,B.oI,B.pF,B.oY,B.pp,B.ot,B.pK,B.pu,B.pk,B.pH,B.oC,B.om,B.oH,B.ol,B.ql,B.ph,B.ok,B.op,B.o9,B.qk,B.pC,B.pr,B.oF,B.oN,B.oL,B.py,B.p8,B.p1,B.pj,B.pB,B.q4,B.pz],t.I)
-B.dR=s([60,28,10,2,0],t.t)
+B.dQ=s([60,28,10,2,0],t.t)
 B.X=new A.cl("Health",3,"health")
 B.ai=new A.cl("Toughness",4,"toughness")
 B.T=new A.cl("Luck",5,"luck")
 B.w=s([B.ah,B.ar,B.aC,B.X,B.ai,B.T],t.dS)
+B.fB=new A.ad(B.o,"Rune stone",'It says "Halvard was here", more or less.',0,"runeStone")
+B.fD=new A.ad(B.o,"Drinking horn","You cannot put it down until it is empty.",1,"drinkingHorn")
+B.fT=new A.ad(B.o,"Little longship","Carved on a long winter evening.",2,"littleLongship")
+B.fs=new A.ad(B.o,"Walrus tusk comb","A warrior with a beard owns two.",3,"tuskComb")
+B.fX=new A.ad(B.o,"Bear claw","The bear had nine more.",4,"bearClaw")
+B.fP=new A.ad(B.o,"Amber drop","The fly has the best seat since the ice.",5,"amberFly")
+B.fN=new A.ad(B.p,"Sealed charter","It gives somebody the right to something.",6,"waxCharter")
+B.fA=new A.ad(B.p,"Tin whistle","One note, and each dog in the shire comes.",7,"tinWhistle")
+B.fR=new A.ad(B.p,"Lion tile","The painter never saw a lion.",8,"lionTile")
+B.fy=new A.ad(B.p,"Pewter tankard","The dent has its own story.",9,"pewterTankard")
+B.fJ=new A.ad(B.p,"Bone knight","He moves two steps and one aside.",10,"boneKnight")
+B.fx=new A.ad(B.p,"Falcon bell","The falcon is somewhere above you.",11,"falconBell")
+B.fC=new A.ad(B.q,"Brass astrolabe","It shows the hour, the star and the way home.",12,"astrolabe")
+B.fv=new A.ad(B.q,"Star box","A thousand pieces of wood and no nail.",13,"starBox")
+B.fG=new A.ad(B.q,"Perfume flask","Roses, and a little smoke.",14,"perfumeFlask")
+B.fp=new A.ad(B.q,"Spice pouch","Worth its weight in silver, and it makes you sneeze.",15,"spicePouch")
+B.fL=new A.ad(B.q,"Blue tile","A wall misses it.",16,"blueTile")
+B.fE=new A.ad(B.q,"Camel bell","The camel follows it. Or the other way around.",17,"camelBell")
+B.fu=new A.ad(B.u,"Paper crane","One of a thousand.",18,"paperCrane")
+B.fU=new A.ad(B.u,"Sake cup","Small, so that you fill it often.",19,"sakeCup")
+B.fV=new A.ad(B.u,"Fox mask","Nobody knows who wore it at the festival.",20,"foxMask")
+B.fo=new A.ad(B.u,"Wave fan","Open it, and you hear the sea.",21,"waveFan")
+B.fH=new A.ad(B.u,"Lacquer comb","Gold flowers that never fall.",22,"lacquerComb")
+B.fQ=new A.ad(B.u,"Wooden koi","It swims only in good stories.",23,"woodenKoi")
+B.fO=new A.ad(B.r,"Knucklebones","Four sheep decide your luck.",24,"knucklebones")
+B.fq=new A.ad(B.r,"Horse-head fiddle","Two strings, and one of them gallops.",25,"horseFiddle")
+B.fz=new A.ad(B.r,"Felt horse","The first horse of every rider.",26,"feltHorse")
+B.fS=new A.ad(B.r,"Snuff bottle","You offer it before you talk.",27,"snuffBottle")
+B.fF=new A.ad(B.r,"Eagle hood","With it, the eagle thinks it is night.",28,"eagleHood")
+B.fM=new A.ad(B.r,"Silver buckle","The horse wears it better than you.",29,"silverBuckle")
+B.ft=new A.ad(B.t,"Beaded pouch","Each colour is a word.",30,"beadedPouch")
+B.fK=new A.ad(B.t,"Birch-bark canoe","The small one, for a small river.",31,"birchCanoe")
+B.fr=new A.ad(B.t,"Bone flute","The birds stop to listen.",32,"boneFlute")
+B.fI=new A.ad(B.t,"Painted pot","The lines go round and never end.",33,"paintedPot")
+B.fW=new A.ad(B.t,"Woven basket","It holds water. Try it.",34,"wovenBasket")
+B.fw=new A.ad(B.t,"Stone bear","It guards whoever carries it.",35,"stoneBear")
+B.dR=s([B.fB,B.fD,B.fT,B.fs,B.fX,B.fP,B.fN,B.fA,B.fR,B.fy,B.fJ,B.fx,B.fC,B.fv,B.fG,B.fp,B.fL,B.fE,B.fu,B.fU,B.fV,B.fo,B.fH,B.fQ,B.fO,B.fq,B.fz,B.fS,B.fF,B.fM,B.ft,B.fK,B.fr,B.fI,B.fW,B.fw],t.cm)
 B.eb=new A.ej(0,"healing")
 B.ec=new A.ej(1,"energyBrew")
 B.cJ=new A.ej(2,"elixir")
@@ -24991,7 +24987,6 @@ B.nq=new A.n("Coyotes around the ponies",B.d,"jackal",null)
 B.o_=new A.n("Herbs from the far canyon",B.e,null,B.ac)
 B.jL=s([B.mv,B.mz,B.mp,B.lC,B.mu,B.mZ,B.nb,B.nq,B.o_],t.n)
 B.jM=s([48,49,50,51,52,53,54,55,56,57,65,66,67,68,69,70],t.t)
-B.B=s([B.o,B.p,B.u,B.r,B.t,B.q],A.Y("p<cV>"))
 B.dG=new A.dc(0,"en")
 B.dH=new A.dc(1,"cs")
 B.dI=new A.dc(2,"de")
@@ -25005,25 +25000,61 @@ B.fl=new A.e7(0,"web")
 B.fm=new A.e7(1,"ios")
 B.fn=new A.e7(2,"android")
 B.dT=s([B.fl,B.fm,B.fn],A.Y("p<e7>"))
-B.l6=new A.aE(B.o,1,0,"reindeer")
-B.l8=new A.aE(B.o,2,1,"fjordHorse")
-B.lk=new A.aE(B.o,3,2,"doleHorse")
-B.l7=new A.aE(B.p,1,3,"dartmoorPony")
-B.lj=new A.aE(B.p,2,4,"palfrey")
-B.ld=new A.aE(B.p,3,5,"courser")
-B.li=new A.aE(B.u,1,6,"donkey")
-B.lc=new A.aE(B.u,2,7,"ridingCamel")
-B.lg=new A.aE(B.u,3,8,"arabianHorse")
-B.lf=new A.aE(B.r,1,9,"packOx")
-B.lh=new A.aE(B.r,2,10,"kisoHorse")
-B.la=new A.aE(B.r,3,11,"nanbuHorse")
-B.l4=new A.aE(B.t,1,12,"bactrianCamel")
-B.lb=new A.aE(B.t,2,13,"mongolianHorse")
-B.le=new A.aE(B.t,3,14,"ferghanaHorse")
-B.ll=new A.aE(B.q,1,15,"packDog")
-B.l5=new A.aE(B.q,2,16,"travoisDog")
-B.l9=new A.aE(B.q,3,17,"dogTrain")
-B.bO=s([B.l6,B.l8,B.lk,B.l7,B.lj,B.ld,B.li,B.lc,B.lg,B.lf,B.lh,B.la,B.l4,B.lb,B.le,B.ll,B.l5,B.l9],A.Y("p<aE>"))
+B.ay=new A.P("Berserker",B.j,B.o,"Bearded axe","Second axe",B.v,B.bz,0,"berserker")
+B.c0=new A.P("Big axe fighter",B.j,B.o,"Dane axe","Long knife",B.v,B.bB,1,"axeman")
+B.aS=new A.P("Shield-wall fighter",B.j,B.o,"Broad sword","Linden shield",B.K,B.b_,2,"shieldman")
+B.bf=new A.P("Bowman",B.l,B.o,"Yew bow","Arrow bag",B.v,B.aZ,3,"bowman")
+B.c6=new A.P("Javelin thrower",B.l,B.o,"Javelins","Hand axe",B.v,B.W,4,"javelinThrower")
+B.cM=new A.P("Axe thrower",B.l,B.o,"Throwing axes","Belt axe",B.v,B.bF,5,"axeThrower")
+B.bg=new A.P("Seer",B.m,B.o,"Rune staff","Rune stones",B.A,B.bG,6,"seer")
+B.cN=new A.P("Rune carver",B.m,B.o,"Carving knife","Rune tablet",B.A,B.aY,7,"runeCarver")
+B.ej=new A.P("Skald",B.m,B.o,"Lyre","Mead horn",B.A,B.bC,8,"skald")
+B.az=new A.P("Knight",B.j,B.p,"Sword","Shield",B.K,B.b_,9,"knight")
+B.c2=new A.P("Billman",B.j,B.p,"Bill hook","Dagger",B.v,B.bB,10,"billman")
+B.cS=new A.P("Man-at-arms",B.j,B.p,"Poleaxe","Rondel dagger",B.v,B.au,11,"manAtArms")
+B.bk=new A.P("Longbowman",B.l,B.p,"Longbow","Arrow sheaf",B.v,B.W,12,"longbowman")
+B.bn=new A.P("Crossbowman",B.l,B.p,"Crossbow","Pavise",B.K,B.bF,13,"crossbowman")
+B.cO=new A.P("Slinger",B.l,B.p,"Staff sling","Stone pouch",B.v,B.au,14,"slinger")
+B.c1=new A.P("Druid",B.m,B.p,"Wooden staff","Herb pouch",B.A,B.cu,15,"druid")
+B.cQ=new A.P("Herb healer",B.m,B.p,"Sickle","Charm bag",B.A,B.bE,16,"herbHealer")
+B.bZ=new A.P("Hermit monk",B.m,B.p,"Pilgrim staff","Relic",B.A,B.bD,17,"hermit")
+B.bo=new A.P("Mamluk",B.j,B.q,"Sabre","Flanged mace",B.v,B.b0,18,"mamluk")
+B.cT=new A.P("Faris",B.j,B.q,"Long lance","Leather shield",B.K,B.b2,19,"faris")
+B.a7=new A.P("Assassin",B.j,B.q,"Curved dagger","Second dagger",B.v,B.bH,20,"assassin")
+B.c4=new A.P("Saddle archer",B.l,B.q,"Horn bow","Arrow case",B.v,B.b1,21,"saddleArcher")
+B.c5=new A.P("Fire thrower",B.l,B.q,"Fire pots","Torch",B.v,B.bH,22,"fireThrower")
+B.bY=new A.P("Javelin rider",B.l,B.q,"Riding javelins","Light shield",B.K,B.W,23,"javelinRider")
+B.aQ=new A.P("Dervish",B.m,B.q,"Curved sword","Prayer beads",B.A,B.b0,24,"dervish")
+B.em=new A.P("Physician",B.m,B.q,"Healer rod","Medicine chest",B.A,B.bE,25,"physician")
+B.ei=new A.P("Alchemist",B.m,B.q,"Acid flask","Brass alembic",B.A,B.aY,26,"alchemist")
+B.aT=new A.P("Samurai",B.j,B.u,"Long sword","Short sword",B.v,B.bI,27,"samurai")
+B.be=new A.P("Warrior monk",B.j,B.u,"Glaive","Belt knife",B.v,B.bB,28,"warriorMonk")
+B.aP=new A.P("Club fighter",B.j,B.u,"Studded club","Short club",B.v,B.au,29,"clubFighter")
+B.eo=new A.P("Mounted archer",B.l,B.u,"Great bow","Humming arrows",B.v,B.aZ,30,"mountedArcher")
+B.bi=new A.P("Foot archer",B.l,B.u,"War bow","Spare arrows",B.v,B.W,31,"footArcher")
+B.aB=new A.P("Ninja",B.l,B.u,"Short blade","Throwing stars",B.v,B.b1,32,"ninja")
+B.ek=new A.P("Mountain ascetic",B.m,B.u,"Ringed staff","Conch horn",B.A,B.bA,33,"ascetic")
+B.cP=new A.P("Court diviner",B.m,B.u,"Paper charms","Star chart",B.A,B.aY,34,"diviner")
+B.eg=new A.P("Shrine keeper",B.m,B.u,"Catalpa bow","Bell wand",B.A,B.bD,35,"shrineKeeper")
+B.aA=new A.P("Lancer",B.j,B.r,"Lance","Round shield",B.K,B.b2,36,"lancer")
+B.aR=new A.P("Sabre rider",B.j,B.r,"Curved sabre","Small shield",B.K,B.b1,37,"sabreRider")
+B.c3=new A.P("Wrestler",B.j,B.r,"Knuckle wraps","Short knife",B.v,B.au,38,"wrestler")
+B.ag=new A.P("Horse archer",B.l,B.r,"Bow","Quiver",B.v,B.W,39,"horseArcher")
+B.bl=new A.P("Lasso rider",B.l,B.r,"Pole lasso","Light javelin",B.v,B.au,40,"lassoRider")
+B.cR=new A.P("Falconer",B.l,B.r,"Short bow","Golden eagle",B.v,B.aX,41,"falconer")
+B.el=new A.P("Sky caller",B.m,B.r,"Drum beater","Sky drum",B.A,B.bE,42,"skyCaller")
+B.ep=new A.P("Bone reader",B.m,B.r,"Bone wand","Shoulder bones",B.A,B.aY,43,"boneReader")
+B.eq=new A.P("Singer",B.m,B.r,"Horse-head fiddle","Fiddle bow",B.A,B.bC,44,"singer")
+B.bj=new A.P("Club warrior",B.j,B.t,"War club","Stone knife",B.v,B.bz,45,"clubWarrior")
+B.c_=new A.P("Armoured fighter",B.j,B.t,"Heavy club","Slat shield",B.K,B.b_,46,"slatFighter")
+B.bm=new A.P("Spear fighter",B.j,B.t,"Stone spear","Hide shield",B.K,B.b2,47,"spearFighter")
+B.bX=new A.P("Woodland archer",B.l,B.t,"Ash bow","Bark quiver",B.v,B.aZ,48,"woodlandArcher")
+B.aq=new A.P("Tracker",B.l,B.t,"Tomahawk","Hunting knife",B.v,B.aX,49,"tracker")
+B.bW=new A.P("Spear thrower",B.l,B.t,"Dart thrower","Dart bundle",B.v,B.bF,50,"spearThrower")
+B.bh=new A.P("Shaman",B.m,B.t,"Spirit staff","Totem",B.A,B.bA,51,"shaman")
+B.en=new A.P("Dream reader",B.m,B.t,"Dream staff","Dream bundle",B.A,B.bG,52,"dreamReader")
+B.eh=new A.P("Storyteller",B.m,B.t,"Talking stick","Shell belt",B.A,B.bC,53,"storyteller")
+B.y=s([B.ay,B.c0,B.aS,B.bf,B.c6,B.cM,B.bg,B.cN,B.ej,B.az,B.c2,B.cS,B.bk,B.bn,B.cO,B.c1,B.cQ,B.bZ,B.bo,B.cT,B.a7,B.c4,B.c5,B.bY,B.aQ,B.em,B.ei,B.aT,B.be,B.aP,B.eo,B.bi,B.aB,B.ek,B.cP,B.eg,B.aA,B.aR,B.c3,B.ag,B.bl,B.cR,B.el,B.ep,B.eq,B.bj,B.c_,B.bm,B.bX,B.aq,B.bW,B.bh,B.en,B.eh],t.dI)
 B.mc=new A.n("Guard the well at night",B.d,null,null)
 B.lH=new A.n("Raiders at the caravan road",B.d,null,null)
 B.nh=new A.n("The riding contest of the emir",B.e,null,B.am)
@@ -25040,8 +25071,8 @@ B.cE=s([],t.AR)
 B.dU=s([],t.s)
 B.jV=s([],t.gS)
 B.dV=s([],t.zp)
-B.bQ=s([],t.t)
-B.bP=s([],t.zz)
+B.bP=s([],t.t)
+B.bO=s([],t.zz)
 B.dW=s([],t.Cf)
 B.jW=s([B.a3,B.R],t.o)
 B.nO=new A.n("Wolves at the fjord farm",B.d,"wolf",null)
@@ -25081,61 +25112,6 @@ B.mq=new A.n("The contest of three targets",B.e,null,B.am)
 B.mr=new A.n("A message to the far clan",B.e,null,B.a_)
 B.k2=s([B.mT,B.nZ,B.lW,B.n_,B.m6,B.nF,B.lT,B.mq,B.mr],t.n)
 B.k3=s(["Horse thief","Grass sea raider","Outcast rider","Salt road robber","Lone wolf rider","Cattle thief","Caravan stalker","Banished archer","Pass robber","Felt tent thief","Falcon thief","Runaway lancer","Frost plain robber"],t.s)
-B.aB=new A.P("Berserker",B.j,B.o,"Bearded axe","Second axe",B.v,B.bz,0,"berserker")
-B.c4=new A.P("Big axe fighter",B.j,B.o,"Dane axe","Long knife",B.v,B.bB,1,"axeman")
-B.aP=new A.P("Shield-wall fighter",B.j,B.o,"Broad sword","Linden shield",B.K,B.b_,2,"shieldman")
-B.bj=new A.P("Bowman",B.l,B.o,"Yew bow","Arrow bag",B.v,B.aZ,3,"bowman")
-B.bX=new A.P("Javelin thrower",B.l,B.o,"Javelins","Hand axe",B.v,B.W,4,"javelinThrower")
-B.cQ=new A.P("Axe thrower",B.l,B.o,"Throwing axes","Belt axe",B.v,B.bF,5,"axeThrower")
-B.bg=new A.P("Seer",B.m,B.o,"Rune staff","Rune stones",B.A,B.bG,6,"seer")
-B.cO=new A.P("Rune carver",B.m,B.o,"Carving knife","Rune tablet",B.A,B.aY,7,"runeCarver")
-B.ep=new A.P("Skald",B.m,B.o,"Lyre","Mead horn",B.A,B.bC,8,"skald")
-B.aA=new A.P("Knight",B.j,B.p,"Sword","Shield",B.K,B.b_,9,"knight")
-B.bW=new A.P("Billman",B.j,B.p,"Bill hook","Dagger",B.v,B.bB,10,"billman")
-B.cR=new A.P("Man-at-arms",B.j,B.p,"Poleaxe","Rondel dagger",B.v,B.au,11,"manAtArms")
-B.bh=new A.P("Longbowman",B.l,B.p,"Longbow","Arrow sheaf",B.v,B.W,12,"longbowman")
-B.bk=new A.P("Crossbowman",B.l,B.p,"Crossbow","Pavise",B.K,B.bF,13,"crossbowman")
-B.cS=new A.P("Slinger",B.l,B.p,"Staff sling","Stone pouch",B.v,B.au,14,"slinger")
-B.c0=new A.P("Druid",B.m,B.p,"Wooden staff","Herb pouch",B.A,B.cu,15,"druid")
-B.cM=new A.P("Herb healer",B.m,B.p,"Sickle","Charm bag",B.A,B.bE,16,"herbHealer")
-B.c5=new A.P("Hermit monk",B.m,B.p,"Pilgrim staff","Relic",B.A,B.bD,17,"hermit")
-B.bl=new A.P("Mamluk",B.j,B.u,"Sabre","Flanged mace",B.v,B.b0,18,"mamluk")
-B.cN=new A.P("Faris",B.j,B.u,"Long lance","Leather shield",B.K,B.b2,19,"faris")
-B.a7=new A.P("Assassin",B.j,B.u,"Curved dagger","Second dagger",B.v,B.bH,20,"assassin")
-B.bY=new A.P("Saddle archer",B.l,B.u,"Horn bow","Arrow case",B.v,B.b1,21,"saddleArcher")
-B.c3=new A.P("Fire thrower",B.l,B.u,"Fire pots","Torch",B.v,B.bH,22,"fireThrower")
-B.c6=new A.P("Javelin rider",B.l,B.u,"Riding javelins","Light shield",B.K,B.W,23,"javelinRider")
-B.aS=new A.P("Dervish",B.m,B.u,"Curved sword","Prayer beads",B.A,B.b0,24,"dervish")
-B.eq=new A.P("Physician",B.m,B.u,"Healer rod","Medicine chest",B.A,B.bE,25,"physician")
-B.en=new A.P("Alchemist",B.m,B.u,"Acid flask","Brass alembic",B.A,B.aY,26,"alchemist")
-B.aR=new A.P("Samurai",B.j,B.r,"Long sword","Short sword",B.v,B.bI,27,"samurai")
-B.bi=new A.P("Warrior monk",B.j,B.r,"Glaive","Belt knife",B.v,B.bB,28,"warriorMonk")
-B.aT=new A.P("Club fighter",B.j,B.r,"Studded club","Short club",B.v,B.au,29,"clubFighter")
-B.eo=new A.P("Mounted archer",B.l,B.r,"Great bow","Humming arrows",B.v,B.aZ,30,"mountedArcher")
-B.bo=new A.P("Foot archer",B.l,B.r,"War bow","Spare arrows",B.v,B.W,31,"footArcher")
-B.az=new A.P("Ninja",B.l,B.r,"Short blade","Throwing stars",B.v,B.b1,32,"ninja")
-B.em=new A.P("Mountain ascetic",B.m,B.r,"Ringed staff","Conch horn",B.A,B.bA,33,"ascetic")
-B.cP=new A.P("Court diviner",B.m,B.r,"Paper charms","Star chart",B.A,B.aY,34,"diviner")
-B.eh=new A.P("Shrine keeper",B.m,B.r,"Catalpa bow","Bell wand",B.A,B.bD,35,"shrineKeeper")
-B.ay=new A.P("Lancer",B.j,B.t,"Lance","Round shield",B.K,B.b2,36,"lancer")
-B.aQ=new A.P("Sabre rider",B.j,B.t,"Curved sabre","Small shield",B.K,B.b1,37,"sabreRider")
-B.c1=new A.P("Wrestler",B.j,B.t,"Knuckle wraps","Short knife",B.v,B.au,38,"wrestler")
-B.ag=new A.P("Horse archer",B.l,B.t,"Bow","Quiver",B.v,B.W,39,"horseArcher")
-B.bn=new A.P("Lasso rider",B.l,B.t,"Pole lasso","Light javelin",B.v,B.au,40,"lassoRider")
-B.cT=new A.P("Falconer",B.l,B.t,"Short bow","Golden eagle",B.v,B.aX,41,"falconer")
-B.el=new A.P("Sky caller",B.m,B.t,"Drum beater","Sky drum",B.A,B.bE,42,"skyCaller")
-B.eg=new A.P("Bone reader",B.m,B.t,"Bone wand","Shoulder bones",B.A,B.aY,43,"boneReader")
-B.ek=new A.P("Singer",B.m,B.t,"Horse-head fiddle","Fiddle bow",B.A,B.bC,44,"singer")
-B.bf=new A.P("Club warrior",B.j,B.q,"War club","Stone knife",B.v,B.bz,45,"clubWarrior")
-B.c_=new A.P("Armoured fighter",B.j,B.q,"Heavy club","Slat shield",B.K,B.b_,46,"slatFighter")
-B.bm=new A.P("Spear fighter",B.j,B.q,"Stone spear","Hide shield",B.K,B.b2,47,"spearFighter")
-B.c2=new A.P("Woodland archer",B.l,B.q,"Ash bow","Bark quiver",B.v,B.aZ,48,"woodlandArcher")
-B.aq=new A.P("Tracker",B.l,B.q,"Tomahawk","Hunting knife",B.v,B.aX,49,"tracker")
-B.bZ=new A.P("Spear thrower",B.l,B.q,"Dart thrower","Dart bundle",B.v,B.bF,50,"spearThrower")
-B.be=new A.P("Shaman",B.m,B.q,"Spirit staff","Totem",B.A,B.bA,51,"shaman")
-B.ej=new A.P("Dream reader",B.m,B.q,"Dream staff","Dream bundle",B.A,B.bG,52,"dreamReader")
-B.ei=new A.P("Storyteller",B.m,B.q,"Talking stick","Shell belt",B.A,B.bC,53,"storyteller")
-B.y=s([B.aB,B.c4,B.aP,B.bj,B.bX,B.cQ,B.bg,B.cO,B.ep,B.aA,B.bW,B.cR,B.bh,B.bk,B.cS,B.c0,B.cM,B.c5,B.bl,B.cN,B.a7,B.bY,B.c3,B.c6,B.aS,B.eq,B.en,B.aR,B.bi,B.aT,B.eo,B.bo,B.az,B.em,B.cP,B.eh,B.ay,B.aQ,B.c1,B.ag,B.bn,B.cT,B.el,B.eg,B.ek,B.bf,B.c_,B.bm,B.c2,B.aq,B.bZ,B.be,B.ej,B.ei],t.dI)
 B.mW=new A.n("Guard the wool wagons",B.d,null,null)
 B.nH=new A.n("Timber for the old bridge",B.e,null,B.aL)
 B.mh=new A.n("Outlaws in the royal wood",B.d,null,null)
@@ -25146,6 +25122,32 @@ B.m3=new A.n("The robber at the ford",B.d,null,null)
 B.mj=new A.n("The stag that fears nobody",B.d,"stag",null)
 B.o2=new A.n("Wreck under the chalk cliffs",B.e,null,B.b3)
 B.k4=s([B.mW,B.nH,B.mh,B.nr,B.lB,B.lJ,B.m3,B.mj,B.o2],t.n)
+B.cA=s([B.F,B.U],t.r)
+B.kQ=new A.aJ([B.F,"Jaws of doom",B.ak,"Rage of the bound"],t.k)
+B.f6=new A.bB(B.o,B.j,"Fenrir","Ice Cave",1.1,B.cA,B.ak,B.kQ,"Torn ribbon Gleipnir","Made of the sound of a cat and the roots of a mountain.","Silver cup of the jarls",0,"fenrir")
+B.jm=s([B.Q,B.U],t.r)
+B.kO=new A.aJ([B.F,"The promised stroke",B.Q,"Holly guard"],t.k)
+B.f5=new A.bB(B.p,B.j,"Green Knight","Green Chapel",1.02,B.jm,B.F,B.kO,"Green sash","Who wears it cannot fall. He said so.","Golden goblet",1,"greenKnight")
+B.dO=s([B.P,B.U],t.r)
+B.kM=new A.aJ([B.P,"Two hungry serpents",B.Q,"Coils of the king"],t.k)
+B.f0=new A.bB(B.q,B.l,"Zahhak","Buried Palace",1.06,B.dO,B.Q,B.kM,"Serpent crown","A thousand years on the throne, less one day.","Ruby lamp",2,"zahhak")
+B.kI=new A.aJ([B.F,"Eight bites",B.P,"River breath"],t.k)
+B.f_=new A.bB(B.u,B.m,"Yamata no Orochi","Mist Gorge",1.055,B.cA,B.P,B.kI,"Orochi scale","One of eight times ten thousand.","Jade tea bowl",3,"orochi")
+B.kZ=new A.aJ([B.P,"Call of the underworld",B.F,"Iron judgement"],t.k)
+B.f3=new A.bB(B.r,B.l,"Erlik Khan","Halls of the Dead",1.05,B.dO,B.F,B.kZ,"Cup of the underworld","It is never empty. Do not ask why.","Golden stag",4,"erlikKhan")
+B.kN=new A.aJ([B.F,"Rockfall",B.Q,"Coat of stone"],t.k)
+B.f2=new A.bB(B.t,B.j,"Stone Coat","Thunder Canyon",1.015,B.cA,B.Q,B.kN,"Stone heart","It beats one time each year.","Copper sun",5,"stoneCoat")
+B.jT=s([B.P,B.F,B.U],t.r)
+B.kW=new A.aJ([B.P,"Storm of wings",B.F,"Falling claw",B.Q,"Wall of feathers"],t.k)
+B.f1=new A.bB(null,B.m,"Roc","Broken Peak",1.065,B.jT,B.Q,B.kW,"Roc feather","A sailor used it as a sail.","Crown of the storm",6,"roc")
+B.jn=s([B.F,B.Q,B.U],t.r)
+B.kK=new A.aJ([B.F,"Eight arms",B.Q,"Cloud of ink",B.P,"Whirlpool"],t.k)
+B.f4=new A.bB(null,B.j,"Kraken","Black Bay",1.05,B.jn,B.P,B.kK,"Kraken beak","It once opened a ship like a nut.","Chest of the drowned",7,"kraken")
+B.jP=s([B.F,B.P,B.U],t.r)
+B.kV=new A.aJ([B.F,"Burning sword",B.P,"Rain of ash",B.ak,"New embers"],t.k)
+B.f7=new A.bB(null,B.j,"Surtr","Muspelheim",1.16,B.jP,B.ak,B.kV,"Hilt of the burning sword","It never became cold.","Hammer of the first smith",8,"surtr")
+B.aw=s([B.f6,B.f5,B.f0,B.f_,B.f3,B.f2,B.f1,B.f4,B.f7],t.Cx)
+B.B=s([B.o,B.p,B.q,B.u,B.r,B.t],A.Y("p<cV>"))
 B.h3=new A.e8(1,"medium")
 B.dX=s([B.dp,B.h3,B.f],A.Y("p<e8>"))
 B.k5=s([72,84,84,80,47,49,46],t.t)
@@ -25169,6 +25171,25 @@ B.np=new A.n("The totem that fell",B.e,null,B.aL)
 B.nS=new A.n("Calm the angry bear",B.d,"bear",null)
 B.lG=new A.n("Wolves in the first snow",B.d,"wolf",null)
 B.kb=s([B.mf,B.mt,B.nI,B.nC,B.nT,B.np,B.nS,B.lG],t.n)
+B.li=new A.aE(B.o,1,0,"reindeer")
+B.l9=new A.aE(B.o,2,1,"fjordHorse")
+B.l4=new A.aE(B.o,3,2,"doleHorse")
+B.l7=new A.aE(B.p,1,3,"dartmoorPony")
+B.la=new A.aE(B.p,2,4,"palfrey")
+B.ll=new A.aE(B.p,3,5,"courser")
+B.l5=new A.aE(B.q,1,6,"donkey")
+B.ld=new A.aE(B.q,2,7,"ridingCamel")
+B.l8=new A.aE(B.q,3,8,"arabianHorse")
+B.lk=new A.aE(B.u,1,9,"packOx")
+B.l6=new A.aE(B.u,2,10,"kisoHorse")
+B.le=new A.aE(B.u,3,11,"nanbuHorse")
+B.lb=new A.aE(B.r,1,12,"bactrianCamel")
+B.lc=new A.aE(B.r,2,13,"mongolianHorse")
+B.lh=new A.aE(B.r,3,14,"ferghanaHorse")
+B.lj=new A.aE(B.t,1,15,"packDog")
+B.lf=new A.aE(B.t,2,16,"travoisDog")
+B.lg=new A.aE(B.t,3,17,"dogTrain")
+B.bQ=s([B.li,B.l9,B.l4,B.l7,B.la,B.ll,B.l5,B.ld,B.l8,B.lk,B.l6,B.le,B.lb,B.lc,B.lh,B.lj,B.lf,B.lg],A.Y("p<aE>"))
 B.ng=new A.n("The scroll in the tower",B.e,null,B.a_)
 B.lA=new A.n("Over the roofs at night",B.d,null,null)
 B.mB=new A.n("A message through the lines",B.e,null,B.a_)
@@ -25186,13 +25207,6 @@ B.ke=s([B.qg,B.qi],t.I)
 B.S=s([B.E,B.H,B.n,B.O,B.I,B.L,B.J,B.G],t.eO)
 B.kf=s([B.X,B.ai,B.T],t.dS)
 B.kg=s([70,25,5,0,0],t.t)
-B.h2=new A.ce(B.o,"The Frozen Mine","Ice lantern",0,"frozenMine")
-B.h_=new A.ce(B.p,"The Hollow Barrow","Barrow crown",1,"hollowBarrow")
-B.h0=new A.ce(B.u,"The Buried Palace","Glass lamp",2,"buriedPalace")
-B.fY=new A.ce(B.r,"The Sunken Cave","Wave mirror",3,"sunkenCave")
-B.h1=new A.ce(B.t,"The Kurgan Halls","Gold stag",4,"kurganHalls")
-B.fZ=new A.ce(B.q,"The Crystal Cave","Crystal cluster",5,"crystalCave")
-B.e_=s([B.h2,B.h_,B.h0,B.fY,B.h1,B.fZ],A.Y("p<ce>"))
 B.kh=s([50,35,13,2,0],t.t)
 B.ki=s([B.X,B.T,B.ai],t.dS)
 B.kj=s([B.K,B.v,B.A],A.Y("p<ei>"))
@@ -25205,32 +25219,7 @@ B.lz=new A.dF("Pouch",20,199,0,"pouch")
 B.lw=new A.dF("Shell",55,499,1,"shell")
 B.lx=new A.dF("Box",120,999,2,"box")
 B.ly=new A.dF("Chest",260,1999,3,"chest")
-B.e0=s([B.lz,B.lw,B.lx,B.ly],A.Y("p<dF>"))
-B.cA=s([B.F,B.U],t.r)
-B.kQ=new A.aJ([B.F,"Jaws of doom",B.ak,"Rage of the bound"],t.k)
-B.f3=new A.bB(B.o,B.j,"Fenrir","Ice Cave",1.1,B.cA,B.ak,B.kQ,"Torn ribbon Gleipnir","Made of the sound of a cat and the roots of a mountain.","Silver cup of the jarls",0,"fenrir")
-B.jm=s([B.Q,B.U],t.r)
-B.kO=new A.aJ([B.F,"The promised stroke",B.Q,"Holly guard"],t.k)
-B.f4=new A.bB(B.p,B.j,"Green Knight","Green Chapel",1.02,B.jm,B.F,B.kO,"Green sash","Who wears it cannot fall. He said so.","Golden goblet",1,"greenKnight")
-B.dO=s([B.P,B.U],t.r)
-B.kM=new A.aJ([B.P,"Two hungry serpents",B.Q,"Coils of the king"],t.k)
-B.f7=new A.bB(B.u,B.l,"Zahhak","Buried Palace",1.06,B.dO,B.Q,B.kM,"Serpent crown","A thousand years on the throne, less one day.","Ruby lamp",2,"zahhak")
-B.kI=new A.aJ([B.F,"Eight bites",B.P,"River breath"],t.k)
-B.f1=new A.bB(B.r,B.m,"Yamata no Orochi","Mist Gorge",1.055,B.cA,B.P,B.kI,"Orochi scale","One of eight times ten thousand.","Jade tea bowl",3,"orochi")
-B.kZ=new A.aJ([B.P,"Call of the underworld",B.F,"Iron judgement"],t.k)
-B.f5=new A.bB(B.t,B.l,"Erlik Khan","Halls of the Dead",1.05,B.dO,B.F,B.kZ,"Cup of the underworld","It is never empty. Do not ask why.","Golden stag",4,"erlikKhan")
-B.kN=new A.aJ([B.F,"Rockfall",B.Q,"Coat of stone"],t.k)
-B.f_=new A.bB(B.q,B.j,"Stone Coat","Thunder Canyon",1.015,B.cA,B.Q,B.kN,"Stone heart","It beats one time each year.","Copper sun",5,"stoneCoat")
-B.jT=s([B.P,B.F,B.U],t.r)
-B.kW=new A.aJ([B.P,"Storm of wings",B.F,"Falling claw",B.Q,"Wall of feathers"],t.k)
-B.f0=new A.bB(null,B.m,"Roc","Broken Peak",1.065,B.jT,B.Q,B.kW,"Roc feather","A sailor used it as a sail.","Crown of the storm",6,"roc")
-B.jn=s([B.F,B.Q,B.U],t.r)
-B.kK=new A.aJ([B.F,"Eight arms",B.Q,"Cloud of ink",B.P,"Whirlpool"],t.k)
-B.f2=new A.bB(null,B.j,"Kraken","Black Bay",1.05,B.jn,B.P,B.kK,"Kraken beak","It once opened a ship like a nut.","Chest of the drowned",7,"kraken")
-B.jP=s([B.F,B.P,B.U],t.r)
-B.kV=new A.aJ([B.F,"Burning sword",B.P,"Rain of ash",B.ak,"New embers"],t.k)
-B.f6=new A.bB(null,B.j,"Surtr","Muspelheim",1.16,B.jP,B.ak,B.kV,"Hilt of the burning sword","It never became cold.","Hammer of the first smith",8,"surtr")
-B.aw=s([B.f3,B.f4,B.f7,B.f1,B.f5,B.f_,B.f0,B.f2,B.f6],t.Cx)
+B.e_=s([B.lz,B.lw,B.lx,B.ly],A.Y("p<dF>"))
 B.nj=new A.n("Hunt the white hare",B.e,null,B.ad)
 B.lP=new A.n("Herring at the skerries",B.e,null,B.bK)
 B.lU=new A.n("Shoot the raven from the mast",B.e,null,B.al)
@@ -25245,6 +25234,13 @@ B.ko=s(["Canyon raid leader","River raid leader","Outcast war leader","Exiled cl
 B.pI=new A.k("wolf","Steppe hound")
 B.q2=new A.k("wolf","Shepherd hound")
 B.kp=s([B.pI,B.q2],t.I)
+B.h0=new A.ce(B.o,"The Frozen Mine","Ice lantern",0,"frozenMine")
+B.fY=new A.ce(B.p,"The Hollow Barrow","Barrow crown",1,"hollowBarrow")
+B.fZ=new A.ce(B.q,"The Buried Palace","Glass lamp",2,"buriedPalace")
+B.h_=new A.ce(B.u,"The Sunken Cave","Wave mirror",3,"sunkenCave")
+B.h1=new A.ce(B.r,"The Kurgan Halls","Gold stag",4,"kurganHalls")
+B.h2=new A.ce(B.t,"The Crystal Cave","Crystal cluster",5,"crystalCave")
+B.e0=s([B.h0,B.fY,B.fZ,B.h_,B.h1,B.h2],A.Y("p<ce>"))
 B.ew=new A.aW(B.bp,3,"Win 3 quests","Each difficulty counts.",null,0,"quests")
 B.er=new A.aW(B.bp,1,"Win a hard quest","The tavern always has one.",null,1,"hardQuest")
 B.ez=new A.aW(B.bp,1,"Bring goods home","Win a quest that ends with goods, not with a fight.",null,2,"goods")
@@ -25292,11 +25288,10 @@ B.kJ=new A.ap(B.lq,[B.kD,B.kw,B.ku,B.kB,B.kv,B.kC,B.kx,B.ks,B.ky,B.e1,B.e1,B.kH,
 B.lu={received:0}
 B.kL=new A.ap(B.lu,[!0],A.Y("ap<c,r>"))
 B.lv={"Fjord raider":0,"Pine wood robber":1,"Ice coast pirate":2,"Mountain pass thief":3,"Outlawed oarsman":4,"Barrow robber":5,"Ship breaker":6,"Reindeer thief":7,"Winter outlaw":8,"Snow road robber":9,"Exiled whaler":10,"Rune thief":11,"Mine deserter":12,"Raider chief":13,"Exiled jarl":14,"Barrow queen":15,"Wolfskin chief":16,"Forest outlaw":17,"Highway robber":18,"Army deserter":19,"Moor bandit":20,Poacher:21,"Cliff smuggler":22,"Market pickpocket":23,"False pilgrim":24,"Hired crossbowman":25,"Toll bridge bully":26,"Grave robber":27,"Runaway squire":28,"Fen lurker":29,"Robber baron":30,"Outlaw captain":31,"Smuggler queen":32,"Hooded abbot":33,"Desert raider":34,"Caravan thief":35,"Bazaar cutpurse":36,"Dune bandit":37,"Oasis robber":38,"Harbour smuggler":39,"False guide":40,"Roof runner":41,"Border deserter":42,"Salt thief":43,"Pearl smuggler":44,"Disgraced guard":45,"Night rider":46,"Dune warlord":47,"Mistress of thieves":48,"Harbour corsair":49,"Prince of beggars":50,"Mountain bandit":51,"Masterless swordsman":52,"Bamboo grove thief":53,"River pirate":54,"Road brigand":55,"Rice thief":56,"Temple robber":57,"Fallen monk":58,"Toll road ruffian":59,"Silk thief":60,"Runaway wrestler":61,"Masked burglar":62,"Lake pirate":63,"Bandit chief":64,"Masterless captain":65,"Pirate queen":66,"Lady of foxes":67,"Horse thief":68,"Grass sea raider":69,"Outcast rider":70,"Salt road robber":71,"Lone wolf rider":72,"Cattle thief":73,"Caravan stalker":74,"Banished archer":75,"Pass robber":76,"Felt tent thief":77,"Falcon thief":78,"Runaway lancer":79,"Frost plain robber":80,"Outcast khan":81,"Horse thief queen":82,"Storm rider":83,"Exiled khatun":84,"Canyon raider":85,"Outcast hunter":86,"River ambusher":87,"Fur thief":88,"Pony raider":89,"Canoe thief":90,"Trap robber":91,"Cliff lookout":92,"Banished warrior":93,"Shell thief":94,"Night scout":95,"Swamp ambusher":96,"Lone trapper":97,"Canyon raid leader":98,"River raid leader":99,"Outcast war leader":100,"Exiled clan mother":101}
-B.kP=new A.ap(B.lv,[B.aB,B.cQ,B.bX,B.bj,B.aP,B.c4,B.c4,B.bj,B.bj,B.aP,B.bX,B.cO,B.aB,B.aP,B.aP,B.bg,B.aB,B.bh,B.aA,B.bW,B.bW,B.bh,B.bk,B.a7,B.c5,B.bk,B.cR,B.cM,B.aA,B.cS,B.aA,B.bh,B.bk,B.c5,B.bl,B.c6,B.a7,B.bY,B.c6,B.a7,B.aS,B.a7,B.cN,B.c3,B.a7,B.bl,B.bY,B.bl,B.a7,B.c3,B.aS,B.bi,B.aR,B.bo,B.bi,B.aT,B.az,B.aT,B.bi,B.aT,B.az,B.c1,B.az,B.bo,B.aT,B.aR,B.bo,B.cP,B.bn,B.ag,B.aQ,B.aQ,B.ag,B.bn,B.ag,B.ag,B.ay,B.c1,B.cT,B.ay,B.aQ,B.aQ,B.bn,B.ay,B.ag,B.bf,B.c2,B.c2,B.aq,B.bm,B.bf,B.aq,B.bZ,B.c_,B.aq,B.aq,B.bZ,B.bm,B.bm,B.bf,B.c_,B.be],A.Y("ap<c,P>"))
-B.kR=new A.aJ([B.aA,10,B.aq,12,B.c0,14,B.ay,16,B.ag,18,B.be,20,B.a7,22,B.aB,24,B.bg,26,B.aS,28,B.aR,30,B.az,32],A.Y("aJ<P,b>"))
+B.kP=new A.ap(B.lv,[B.ay,B.cM,B.c6,B.bf,B.aS,B.c0,B.c0,B.bf,B.bf,B.aS,B.c6,B.cN,B.ay,B.aS,B.aS,B.bg,B.ay,B.bk,B.az,B.c2,B.c2,B.bk,B.bn,B.a7,B.bZ,B.bn,B.cS,B.cQ,B.az,B.cO,B.az,B.bk,B.bn,B.bZ,B.bo,B.bY,B.a7,B.c4,B.bY,B.a7,B.aQ,B.a7,B.cT,B.c5,B.a7,B.bo,B.c4,B.bo,B.a7,B.c5,B.aQ,B.be,B.aT,B.bi,B.be,B.aP,B.aB,B.aP,B.be,B.aP,B.aB,B.c3,B.aB,B.bi,B.aP,B.aT,B.bi,B.cP,B.bl,B.ag,B.aR,B.aR,B.ag,B.bl,B.ag,B.ag,B.aA,B.c3,B.cR,B.aA,B.aR,B.aR,B.bl,B.aA,B.ag,B.bj,B.bX,B.bX,B.aq,B.bm,B.bj,B.aq,B.bW,B.c_,B.aq,B.aq,B.bW,B.bm,B.bm,B.bj,B.c_,B.bh],A.Y("ap<c,P>"))
 B.ls={"iso_8859-1:1987":0,"iso-ir-100":1,"iso_8859-1":2,"iso-8859-1":3,latin1:4,l1:5,ibm819:6,cp819:7,csisolatin1:8,"iso-ir-6":9,"ansi_x3.4-1968":10,"ansi_x3.4-1986":11,"iso_646.irv:1991":12,"iso646-us":13,"us-ascii":14,us:15,ibm367:16,cp367:17,csascii:18,ascii:19,csutf8:20,"utf-8":21}
 B.Y=new A.kc()
-B.kS=new A.ap(B.ls,[B.Z,B.Z,B.Z,B.Z,B.Z,B.Z,B.Z,B.Z,B.Z,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.D,B.D],A.Y("ap<c,ea>"))
+B.kR=new A.ap(B.ls,[B.Z,B.Z,B.Z,B.Z,B.Z,B.Z,B.Z,B.Z,B.Z,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.Y,B.D,B.D],A.Y("ap<c,ea>"))
 B.b5=new A.dC(0,"address")
 B.b6=new A.dC(1,"reset")
 B.b8=new A.dC(3,"addressRemoved")
@@ -25330,10 +25325,11 @@ B.ap={}
 B.cF=new A.ap(B.ap,[],A.Y("ap<cl,b>"))
 B.cG=new A.ap(B.ap,[],A.Y("ap<c,f<c>>"))
 B.e4=new A.ap(B.ap,[],t.hD)
-B.kT=new A.ap(B.ap,[],A.Y("ap<c,b>"))
+B.kS=new A.ap(B.ap,[],A.Y("ap<c,b>"))
 B.e2=new A.ap(B.ap,[],A.Y("ap<c,l?>"))
 B.rL=new A.ap(B.ap,[],A.Y("ap<c,c?>"))
 B.e3=new A.ap(B.ap,[],A.Y("ap<ho,@>"))
+B.kU=new A.aJ([B.az,10,B.aq,12,B.c1,14,B.aA,16,B.ag,18,B.bh,20,B.a7,22,B.ay,24,B.bg,26,B.aQ,28,B.aT,30,B.aB,32],A.Y("aJ<P,b>"))
 B.lp={frostTroll:0,blackKnight:1,sandSerpent:2,eightHeadedSerpent:3,graveKhan:4,stoneGiant:5,stormDragon:6,fireGiant:7}
 B.kX=new A.ap(B.lp,["fenrir","greenKnight","zahhak","orochi","erlikKhan","stoneCoat","roc","surtr"],t.hD)
 B.lr={"Frost Troll":0,"Black Knight":1,"Sand Serpent":2,"Eight-Headed Serpent":3,"Grave Khan":4,"Stone Giant":5,"Storm Dragon":6,"Fire Giant":7}
@@ -25438,8 +25434,8 @@ B.ry=new A.aO(B.bc,B.a6,!0,!1,!1,!1)
 B.rz=new A.hv(0,"strike")
 B.eH=new A.hv(1,"heavy")
 B.eI=new A.hv(2,"guard")
-B.kU=new A.ap(B.ap,[],A.Y("ap<c,l>"))
-B.rD=new A.m7(B.kU)
+B.kT=new A.ap(B.ap,[],A.Y("ap<c,l>"))
+B.rD=new A.m7(B.kT)
 B.rE=new A.hI(null,null,null,null,!0)
 B.ji=s([B.rE],t.z1)
 B.eK=new A.my(B.ji)
