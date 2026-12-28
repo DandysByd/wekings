@@ -2,7 +2,7 @@ import { argv } from 'node:process';
 import { pathToFileURL } from 'node:url';
 
 const languages = ['en', 'cs', 'de', 'es', 'it'];
-const texts = ['about', 'privacy', 'terms'];
+const texts = ['about', 'privacy', 'terms', 'delete-account'];
 const readJson = (text) => {
   try {
     return JSON.parse(text);
