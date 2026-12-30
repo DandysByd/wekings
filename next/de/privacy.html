@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2b2118">
+    <link rel="icon" type="image/png" sizes="32x32" href="/wekings/next/assets/extra/emblem-32.png">
+    <link rel="apple-touch-icon" href="/wekings/next/assets/extra/emblem-192.png">
+    <link rel="preload" href="/wekings/next/assets/fonts/AlegreyaSC-Bold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/wekings/next/assets/fonts/Alegreya-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <title>Datenschutz bei WeKings</title>
+    <meta name="description" content="Was das Spiel WeKings über dich weiß, warum und wie lange. Wie du deine Daten liest, mitnimmst oder löschst.">
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://dandysbyd.github.io/wekings/next/de/privacy">
+    <link rel="alternate" hreflang="en" href="https://dandysbyd.github.io/wekings/next/privacy">
+    <link rel="alternate" hreflang="cs" href="https://dandysbyd.github.io/wekings/next/cs/privacy">
+    <link rel="alternate" hreflang="de" href="https://dandysbyd.github.io/wekings/next/de/privacy">
+    <link rel="alternate" hreflang="es" href="https://dandysbyd.github.io/wekings/next/es/privacy">
+    <link rel="alternate" hreflang="it" href="https://dandysbyd.github.io/wekings/next/it/privacy">
+    <link rel="alternate" hreflang="x-default" href="https://dandysbyd.github.io/wekings/next/privacy">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WeKings">
+    <meta property="og:title" content="Datenschutz bei WeKings">
+    <meta property="og:description" content="Was das Spiel WeKings über dich weiß, warum und wie lange. Wie du deine Daten liest, mitnimmst oder löschst.">
+    <meta property="og:url" content="https://dandysbyd.github.io/wekings/next/de/privacy">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:image" content="https://dandysbyd.github.io/wekings/next/assets/extra/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="WeKings">
+    <meta name="twitter:card" content="summary_large_image">
+    <style>@font-face { font-family: 'Alegreya SC'; src: url('/wekings/next/assets/fonts/AlegreyaSC-Bold.woff2') format('woff2'); font-display: swap; font-weight: 700; }
+@font-face { font-family: Alegreya; src: url('/wekings/next/assets/fonts/Alegreya-Regular.woff2') format('woff2'); font-display: swap; font-weight: 400; }
+@font-face { font-family: Alegreya; src: url('/wekings/next/assets/fonts/Alegreya-Medium.woff2') format('woff2'); font-display: swap; font-weight: 500; }
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 0 12px;
+  font: 400 1.18rem/1.55 Alegreya, Georgia, serif;
+  color: #2a1d12;
+  background:
+    linear-gradient(rgb(20 10 4 / 48%), rgb(20 10 4 / 48%)),
+    url('/wekings/next/assets/scenes/wood.webp') center top / 320px auto,
+    #452a15;
+}
+h1, h2, strong { color: #3a2413; }
+h1, h2, header a, .play { font-family: 'Alegreya SC', Georgia, serif; font-weight: 700; }
+h1 { margin: 0 0 1.1rem; font-size: clamp(1.9rem, 6vw, 2.7rem); line-height: 1.1; text-wrap: balance; }
+h2 { margin: 2.3rem 0 0.35rem; font-size: 1.45rem; line-height: 1.2; text-wrap: balance; }
+p { margin: 0 0 0.9rem; text-wrap: pretty; }
+strong { font-weight: 500; }
+ul { margin: 0 0 1rem; padding-left: 1.15rem; }
+li { margin-bottom: 0.45rem; }
+li::marker { color: #8a5a1c; }
+a { color: #5b2d0c; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid #1d1209; outline-offset: 3px; border-radius: 2px; }
+
+header { max-width: 47rem; margin: 0 auto; padding: 18px 8px 26px; }
+header a { display: inline-flex; align-items: center; gap: 14px; color: #f8e6b4; font-size: 1.7rem; letter-spacing: 0.04em; text-decoration: none; text-shadow: 0 2px 3px rgb(0 0 0 / 80%); }
+header img { border-radius: 50%; box-shadow: 0 0 0 1px #2a190b, 0 0 0 3px #c9992b, 0 0 0 4px #2a190b, 0 5px 10px rgb(0 0 0 / 55%); }
+header a:focus-visible, footer a:focus-visible { outline-color: #f0cf6a; }
+
+main { position: relative; isolation: isolate; max-width: 47rem; margin: 0 auto; padding: clamp(1.6rem, 6vw, 3.4rem) clamp(1.1rem, 7vw, 4rem); }
+main::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at 12% 8%, rgb(255 250 232 / 60%), transparent 46%),
+    url('/wekings/next/assets/scenes/parchment.webp') center top / 47rem auto,
+    #ecdcb2;
+  box-shadow: inset 0 0 40px rgb(122 84 34 / 40%), inset 0 0 4px rgb(70 42 12 / 60%);
+  filter: url(#deckle) drop-shadow(0 12px 16px rgb(0 0 0 / 55%));
+}
+main img { display: block; width: 100%; height: auto; margin: 1.3rem 0; border: 1px solid #2a190b; box-shadow: 0 0 0 3px #b98a22, 0 0 0 4px #2a190b, 0 8px 18px rgb(0 0 0 / 35%); }
+main img:first-child { margin: 0 0 2rem; }
+.play {
+  display: inline-block;
+  margin: 0.5rem 0;
+  padding: 0.55rem 1.7rem;
+  border: 1px solid #4a3009;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #f7dd86 0%, #e0b545 38%, #b98a22 72%, #9a6f16 100%);
+  box-shadow: inset 0 1px 0 rgb(255 250 220 / 80%), 0 3px 8px rgb(0 0 0 / 40%);
+  color: #33210a;
+  font-size: 1.2rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+.play:hover { filter: brightness(1.07); }
+.version { margin: 2.4rem 0 0; color: #5a4630; font-style: italic; }
+
+footer { max-width: 47rem; margin: 0 auto; padding: 26px 8px 40px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+footer nav + nav { margin-top: 10px; }
+footer a { padding: 6px 0; color: #f3e6c4; }
+footer a[aria-current] { color: #f0cf6a; text-decoration: none; }
+footer nav.flags { gap: 4px; margin-left: -7px; }
+.flags a { display: grid; place-items: center; width: 50px; height: 44px; padding: 0; }
+.flags svg { display: block; border-radius: 2px; box-shadow: 0 0 0 1px #2a190b, 0 2px 4px rgb(0 0 0 / 50%); }
+.flags a[aria-current] svg { box-shadow: 0 0 0 1px #2a190b, 0 0 0 4px #c9992b, 0 0 0 5px #2a190b, 0 4px 7px rgb(0 0 0 / 60%); }</style>
+  </head>
+  <body>
+    <svg width="0" height="0" aria-hidden="true">
+      <filter id="deckle" x="-3%" y="-3%" width="106%" height="106%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="11" result="grain" />
+        <feDisplacementMap in="SourceGraphic" in2="grain" scale="9" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </svg>
+    <header>
+      <a href="/wekings/next/"><img src="/wekings/next/assets/extra/emblem-192.png" alt="" width="56" height="56">WeKings</a>
+    </header>
+    <main>
+      
+      <h1>Datenschutz</h1>
+      <p>Hier steht, was WeKings über dich weiß, warum und wie lange. Wir verkaufen keine Daten, zeigen keine Werbung und verfolgen dich nicht auf anderen Seiten.</p>
+      <h2>Was wir speichern</h2>
+      <ul><li><strong>Dein Konto.</strong> Deine E-Mail-Adresse (bei einem Konto aus der Zeit vor dem 29. Dezember 2026 vielleicht ein Login-Name), ein Code aus deinem Passwort und die Sprache unserer Nachrichten. Dein Passwort können wir nicht lesen. Das alles bleibt, bis du das Konto löschst.</li><li><strong>Anmeldung mit Google.</strong> Wenn du sie wählst, bekommen wir deine E-Mail-Adresse und die Nummer deines Google-Kontos, sonst nichts. Google erfährt, dass du dich bei WeKings anmeldest.</li><li><strong>Deine Anmeldungen.</strong> Die Anmeldung jedes Geräts endet nach 30 Tagen.</li><li><strong>Dein Held.</strong> Der Name, das Aussehen, die Ausrüstung, die Quests und die Duelle. Andere Spieler sehen deinen Helden und seine Duelle, aber nie deine E-Mail-Adresse. Die Aufzeichnung eines Duells verschwindet nach 30 Tagen.</li><li><strong>Die Tage, an denen du spielst.</strong> Damit zählen wir die Spieler. Sie verschwinden nach 90 Tagen.</li><li><strong>Deine Käufe.</strong> Das Paket, der Preis, der Tag, der Store, der die Zahlung angenommen hat, die Nummer des Kaufs in diesem Store, und ob der Store das Geld zurückgegeben hat. Das Steuerrecht verlangt, dass wir sie aufbewahren. Wenn du das Konto löschst, bleiben sie ohne deinen Namen.</li><li><strong>Deine IP-Adresse.</strong> Mit ihr wehren wir Angriffe auf das Spiel ab. In der Datenbank steht sie nur als Code, höchstens 30 Tage.</li></ul>
+      <h2>Was wir nur mit deiner Zustimmung speichern</h2>
+      <p>Wenn das Spiel einen Fehler hat, kann es uns einen Bericht schicken. Es kann uns auch sagen, wie lange eine Seite geladen hat. Im Bericht stehen die Seite, die Version und der Text des Fehlers, aber kein Name und keine Adresse. Er verschwindet nach 90 Tagen. Deine Antwort kannst du jederzeit unter „Konto“ ändern.</p>
+      <h2>Spielstatistik, nur mit deiner Zustimmung</h2>
+      <p>Das Spiel fragt dich einmal, ob es uns melden darf, wie gespielt wird. Wenn du Ja sagst, schickt es Ereignisse an PostHog, unseren Analysedienst: welche Seiten du öffnest, wie lange du spielst und was du im Spiel tust, etwa Quests, Kämpfe, Gegenstände, Duelle, Reisen und Perlen. Jedes Ereignis enthält die App, ihre Version, deine Sprache und eine zufällige Nummer dieses Geräts. Es enthält nie deinen Namen, deinen Login-Namen, deine E-Mail-Adresse oder einen Text, den du schreibst. PostHog speichert die Ereignisse in Frankfurt, Deutschland, höchstens ein Jahr lang, und speichert die Adresse deiner Verbindung nicht. Wenn du Nein sagst, schickt das Spiel nichts und löscht die zufällige Nummer. Deine Antwort kannst du jederzeit unter „Konto“ ändern.</p>
+      <h2>Wer dir die Seite schickt</h2>
+      <p>Die Dateien des Spiels kommen von GitHub Pages. GitHub bekommt bei jedem Besuch die IP-Adresse und speichert sie für die eigene Sicherheit. Mehr steht in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+      <h2>Unsere Nachrichten</h2>
+      <p>Wir schreiben dir E-Mails nur über dein Konto: um die Adresse zu bestätigen, um dir ein neues Passwort zu geben und um dir eine Änderung zu melden. Wir schicken keine Werbung.</p>
+      <h2>Wer sonst noch Daten bekommt</h2>
+      <ul><li>die Firma, die unseren Server betreibt</li><li>die Firma, die unsere Nachrichten verschickt</li><li>Apple, Google oder Stripe, wenn du Perlen kaufst. In der iPhone-App nimmt der App Store die Zahlung an, in der Android-App Google Play, und im Browser Stripe. Wir sehen deine Karte nie. Wir senden dem Store eine Zufallsnummer deines Kontos, damit die Perlen auf das richtige Konto kommen. Der Store sagt uns, ob er die Zahlung angenommen oder zurückgegeben hat.</li><li>PostHog, wenn du der Spielstatistik zustimmst.</li></ul>
+      <h2>Was dein Gerät speichert</h2>
+      <p>Das Spiel verwendet keine Cookies. Dein Gerät speichert nur, was das Spiel braucht: deine Anmeldung, deine Sprache, die Lautstärke, deine Antworten zu den Berichten und zur Spielstatistik und nach einem Ja zur Statistik eine zufällige Nummer.</p>
+      <h2>Deine Rechte</h2>
+      <ul><li>Um deine Daten zu lesen oder mitzunehmen, öffne „Konto“ und drücke „Meine Daten speichern“.</li><li>Um dein Konto und deinen Helden zu löschen, öffne „Konto“ und drücke „Konto löschen“. Aus unseren Sicherungen verschwinden sie nach höchstens fünf Wochen. 90 Tage lang behalten wir nur die zufällige Nummer des Kontos, damit eine alte Sicherung es nicht zurückbringt.</li><li>Du kannst dich auch bei der Datenschutzbehörde deines Landes beschweren.</li></ul>
+      <p>Die Rechtsgründe stehen in Artikel 6 Absatz 1 der DSGVO. Für das Konto und den Helden ist es der Vertrag mit dir (b). Für die Käufe ist es das Steuerrecht (c). Für die IP-Adresse und die Tage ist es unser Interesse an einem sicheren und funktionierenden Spiel (f). Für die Berichte und die Spielstatistik ist es deine Einwilligung (a).</p>
+      <h2>Kinder</h2>
+      <p>Wenn du jünger als 16 bist, frag deine Eltern, bevor du spielst.</p>
+      <p class="version">Stand: 30. Dezember 2026.</p>
+    </main>
+    <footer>
+      <nav aria-label="WeKings">
+        <a href="/wekings/next/">Spielen</a>
+        <a href="/wekings/next/de/about">Über das Spiel</a>
+        <a href="/wekings/next/de/privacy" aria-current="page">Datenschutz</a>
+        <a href="/wekings/next/de/terms">Nutzungsbedingungen</a>
+        <a href="/wekings/next/de/delete-account">Konto löschen</a>
+      </nav>
+      <nav class="flags" aria-label="Sprache">
+        <a href="/wekings/next/privacy" lang="en" hreflang="en" aria-label="English" title="English"><svg viewBox="0 0 60 40" width="36" height="24" aria-hidden="true"><path fill="#012169" d="M0 0H60V40H0Z"/><path fill="#ffffff" d="M0 0H7.2L60 35.2V40H52.8L0 4.8ZM60 0V4.8L7.2 40H0V35.2L52.8 0Z"/><path fill="#c8102e" d="M0 0L30 20H25.2L0 3.2ZM60 40L30 20H34.8L60 36.8ZM60 0H55.2L25.2 20H30ZM0 40H4.8L34.8 20H30Z"/><path fill="#ffffff" d="M24 0H36V14H60V26H36V40H24V26H0V14H24Z"/><path fill="#c8102e" d="M26.4 0H33.6V16.4H60V23.6H33.6V40H26.4V23.6H0V16.4H26.4Z"/></svg></a>
+        <a href="/wekings/next/cs/privacy" lang="cs" hreflang="cs" aria-label="Čeština" title="Čeština"><svg viewBox="0 0 60 40" width="36" height="24" aria-hidden="true"><path fill="#ffffff" d="M0 0H60V20H0Z"/><path fill="#d7141a" d="M0 20H60V40H0Z"/><path fill="#11457e" d="M0 0L30 20L0 40Z"/></svg></a>
+        <a href="/wekings/next/de/privacy" lang="de" hreflang="de" aria-label="Deutsch" title="Deutsch" aria-current="page"><svg viewBox="0 0 60 40" width="36" height="24" aria-hidden="true"><path fill="#1a1a1a" d="M0 0H60V14H0Z"/><path fill="#dd0000" d="M0 13.33H60V27H0Z"/><path fill="#ffce00" d="M0 26.67H60V40H0Z"/></svg></a>
+        <a href="/wekings/next/es/privacy" lang="es" hreflang="es" aria-label="Español" title="Español"><svg viewBox="0 0 60 40" width="36" height="24" aria-hidden="true"><path fill="#aa151b" d="M0 0H60V40H0Z"/><path fill="#f1bf00" d="M0 10H60V30H0Z"/></svg></a>
+        <a href="/wekings/next/it/privacy" lang="it" hreflang="it" aria-label="Italiano" title="Italiano"><svg viewBox="0 0 60 40" width="36" height="24" aria-hidden="true"><path fill="#ffffff" d="M0 0H60V40H0Z"/><path fill="#009246" d="M0 0H20V40H0Z"/><path fill="#ce2b37" d="M40 0H60V40H40Z"/></svg></a>
+      </nav>
+    </footer>
+  </body>
+</html>
