@@ -1,11 +1,11 @@
 # WeKings
 
-> WeKings is a free 2D role-playing game for the browser. Choose a birthplace, send your hero on quests and learn one of 54 specializations.
+> WeKings is a free 2D role-playing game for the browser. Choose a birthplace, send your hero on quests and learn one of 63 specializations.
 
 ## Pages
 
 - [The game](https://dandysbyd.github.io/wekings/next/)
-- [About the game](https://dandysbyd.github.io/wekings/next/about): WeKings is a free 2D role-playing game for the browser. Choose a birthplace, send your hero on quests and learn one of 54 specializations.
+- [About the game](https://dandysbyd.github.io/wekings/next/about): WeKings is a free 2D role-playing game for the browser. Choose a birthplace, send your hero on quests and learn one of 63 specializations.
 - [Privacy](https://dandysbyd.github.io/wekings/next/privacy): What the game WeKings knows about you, why, and for how long. How you read your data, take it with you or delete it.
 - [Terms](https://dandysbyd.github.io/wekings/next/terms): The rules for everybody who plays WeKings: your account or your world, the pearls, changes of the game and what we answer for.
 - [Delete the account](https://dandysbyd.github.io/wekings/next/delete-account): How to delete your account in the game WeKings and all data that belongs to it: the steps, what goes at once, and what stays for how long.
@@ -18,11 +18,11 @@ Choose a birthplace, or let fate choose it. Give your hero a face and a name. Th
 
 ### What can my hero become?
 
-Each hero starts as a farmhand. At level 10, a trial gives the class: close combat, ranged combat or mystic. At level 15, another trial gives one of 54 specializations, for example Berserker, Samurai, Ninja or Druid. From level 20, your hero can add a second specialization of the same class.
+Each hero starts as a farmhand. At level 10, a trial gives the class: close combat, ranged combat or mystic. At level 15, another trial gives one of 63 specializations, for example Berserker, Samurai, Ninja or Druid. From level 20, your hero can add a second specialization of the same class.
 
 ### Which lands are in the world?
 
-The world has six lands: Scandia, Albion, Persia, Yamato, Scythia and Vinland. Each land has its own village, people, animals, enemies and bosses. The birthplace also gives your hero a trait for life.
+The world has seven lands: Scandia, Albion, Persia, Yamato, Scythia, Vinland and Kemet. Each land has its own village, people, animals, enemies and bosses. The birthplace also gives your hero a trait for life.
 
 ### How do the fights work?
 
