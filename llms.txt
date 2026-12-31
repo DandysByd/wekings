@@ -1,0 +1,49 @@
+# WeKings
+
+> WeKings is a free 2D role-playing game for the browser. Choose a birthplace, send your hero on quests and learn one of 63 specializations.
+
+## Pages
+
+- [The game](https://dandysbyd.github.io/wekings/)
+- [About the game](https://dandysbyd.github.io/wekings/about): WeKings is a free 2D role-playing game for the browser. Choose a birthplace, send your hero on quests and learn one of 63 specializations.
+- [Privacy](https://dandysbyd.github.io/wekings/privacy): What the game WeKings knows about you, why, and for how long. How you read your data, take it with you or delete it.
+- [Terms](https://dandysbyd.github.io/wekings/terms): The rules for everybody who plays WeKings: your account or your world, the pearls, changes of the game and what we answer for.
+- [Delete the account](https://dandysbyd.github.io/wekings/delete-account): How to delete your account in the game WeKings and all data that belongs to it: the steps, what goes at once, and what stays for how long.
+
+## Questions
+
+### How do I start?
+
+Choose a birthplace, or let fate choose it. Give your hero a face and a name. Then go to the tavern and take one of three quests. Each quest shows its time, its energy, its gold, its experience and its item.
+
+### What can my hero become?
+
+Each hero starts as a farmhand. At level 10, a trial gives the class: close combat, ranged combat or mystic. At level 15, another trial gives one of 63 specializations, for example Berserker, Samurai, Ninja or Druid. From level 20, your hero can add a second specialization of the same class.
+
+### Which lands are in the world?
+
+The world has seven lands: Scandia, Albion, Persia, Yamato, Scythia, Vinland and Kemet. Each land has its own village, people, animals, enemies and bosses. The birthplace also gives your hero a trait for life.
+
+### How do the fights work?
+
+The fights run without buttons. The stats, the gear and the specialization of your hero decide, with some luck. Bandits or wild animals can ambush your hero on the road, and some quests end with a last fight.
+
+### Do I play against other people?
+
+Yes. From level 3, you fight duels against the heroes of other players. Your hero fights automatically, also when you are offline. Nobody can take your gold or your items.
+
+### How much time does the game need?
+
+A few minutes a day are sufficient. Quests, travels and farm work take real time, and they continue when you close the game.
+
+### Is WeKings free?
+
+Yes. The full game is free, and it has no advertisements. Pearls save time, and you find them in the game too. They never buy strength, items or a won fight.
+
+### Where can I play?
+
+You can play in each modern web browser on a computer, a tablet or a phone. You do not install anything.
+
+### Which languages does the game speak?
+
+The game speaks English, Czech, German, Spanish and Italian. The people of the villages speak all five languages with voices made by a computer. No real person was copied. Czech voices: Built with Fish Audio.
