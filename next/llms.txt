@@ -46,4 +46,4 @@ You can play in each modern web browser on a computer, a tablet or a phone. You 
 
 ### Which languages does the game speak?
 
-The game speaks English, Czech, German, Spanish and Italian. The people of the villages speak all five languages with voices made by a computer. No real person was copied. Czech voices: Built with Fish Audio.
+The game speaks English, Czech, German, Spanish and Italian. The people of the villages speak all five languages with voices made by a computer. No real person was copied.
